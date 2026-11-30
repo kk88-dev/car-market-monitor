@@ -106,5 +106,14 @@
   "new": 1,
   "removed": 0,
   "sold": 1
+ },
+ {
+  "active": 178,
+  "date": "2026-12-01",
+  "deals": 43,
+  "median_price": 31344,
+  "new": 3,
+  "removed": 1,
+  "sold": 1
  }
 ]
