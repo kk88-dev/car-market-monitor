@@ -2931,5 +2931,110 @@
   "title": "Mercedes-Benz GLE-Class",
   "type": "price",
   "year": 2018
+ },
+ {
+  "date": "2026-12-04",
+  "id": "39896792",
+  "price": 24399,
+  "title": "Mercedes-Benz GLE-Class",
+  "type": "back",
+  "year": 2015
+ },
+ {
+  "date": "2026-12-04",
+  "days": 14,
+  "id": "39582725",
+  "price": 26000,
+  "reason": "снято с продажи",
+  "title": "Mercedes-Benz GLE-Class",
+  "type": "removed",
+  "year": 2017
+ },
+ {
+  "date": "2026-12-04",
+  "days": 11,
+  "id": "39847996",
+  "price": 34000,
+  "reason": "отмечено «продано»",
+  "title": "Mercedes-Benz GLE-Class",
+  "type": "sold",
+  "year": 2017
+ },
+ {
+  "date": "2026-12-04",
+  "diff": -100,
+  "id": "37091091",
+  "new": 27100,
+  "old": 27200,
+  "price": 27200,
+  "title": "Mercedes-Benz GLE-Class",
+  "type": "price",
+  "year": 2015
+ },
+ {
+  "date": "2026-12-04",
+  "diff": -500,
+  "id": "38424362",
+  "new": 25000,
+  "old": 25500,
+  "price": 25500,
+  "title": "Mercedes-Benz GLE-Class",
+  "type": "price",
+  "year": 2017
+ },
+ {
+  "date": "2026-12-04",
+  "diff": -300,
+  "id": "40159882",
+  "new": 37000,
+  "old": 37300,
+  "price": 37300,
+  "title": "Mercedes-Benz GLE-Class",
+  "type": "price",
+  "year": 2018
+ },
+ {
+  "date": "2026-12-04",
+  "diff": -100,
+  "id": "40373184",
+  "new": 28100,
+  "old": 28200,
+  "price": 28200,
+  "title": "Mercedes-Benz GLE-Class",
+  "type": "price",
+  "year": 2016
+ },
+ {
+  "date": "2026-12-04",
+  "diff": -510,
+  "id": "40537846",
+  "new": 26990,
+  "old": 27500,
+  "price": 27500,
+  "title": "Mercedes-Benz GLE-Class",
+  "type": "price",
+  "year": 2018
+ },
+ {
+  "date": "2026-12-04",
+  "diff": -1000,
+  "id": "40662043",
+  "new": 28500,
+  "old": 29500,
+  "price": 29500,
+  "title": "Mercedes-Benz GLE-Class",
+  "type": "price",
+  "year": 2017
+ },
+ {
+  "date": "2026-12-04",
+  "diff": -10,
+  "id": "40736605",
+  "new": 30990,
+  "old": 31000,
+  "price": 31000,
+  "title": "Mercedes-Benz GLE-Class Coupe",
+  "type": "price",
+  "year": 2015
  }
 ]
