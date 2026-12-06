@@ -55,7 +55,7 @@ class DemoMarket:
         a = self.ads.get(params["auto_id"])
         if not a or a["state"] == "deleted":
             return 404, {}
-        return 200, {"modelId": 1, "dealer": {"id": 7 if a["dealer"] else 0}, "title": "Демо Авто", "USD": a["price"], "VIN": "",
+        return 200, {"modelId": 1, "firstTime": int(params["auto_id"]) % 3 != 0, "dealer": {"id": 7 if a["dealer"] else 0}, "title": "Демо Авто", "USD": a["price"], "VIN": "",
                      "linkToView": "#", "locationCityName": a["city"],
                      "autoData": {"year": a["year"], "raceInt": a["mileage"], "fuelName": f"Дизель, {a['engine']} л.",
                                   "gearboxName": a["gearbox"], "driveName": "Передній", "version": a["version"],

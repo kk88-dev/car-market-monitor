@@ -74,7 +74,7 @@ class FakeMarket:
         if a is None or a["state"] == "deleted":
             return 404, {"error": "not found"}
         return 200, {
-            "title": "Test Car", "USD": a["price"], "VIN": a["vin"], "linkToView": f"/auto_test_{params['auto_id']}.html",
+            "title": "Test Car", "firstTime": True, "USD": a["price"], "VIN": a["vin"], "linkToView": f"/auto_test_{params['auto_id']}.html",
             "locationCityName": "Київ",
             "autoData": {"year": a["year"], "raceInt": a["mileage"], "fuelName": "Дизель, 2 л.",
                          "gearboxName": "Автомат", "isSold": a["state"] == "sold", "statusId": 0, "fromArchive": False},

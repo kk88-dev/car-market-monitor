@@ -361,6 +361,7 @@ def parse_info(auto_id, j):
         "updated": j.get("updateDate") or "",
         "dealer": bool((j.get("dealer") or {}).get("id")),
         "tech_checked": bool(j.get("technicalChecked")),
+        "first_time": j.get("firstTime") if isinstance(j.get("firstTime"), bool) else None,
         "is_sold": bool(ad.get("isSold")),
         "archived": bool(ad.get("fromArchive")),
         "status_id": ad.get("statusId"),
@@ -469,7 +470,7 @@ def describe(params, names=None):
 
 DETAIL_FIELDS = ("title", "version", "year", "mileage", "fuel", "gearbox", "drive",
                  "city", "vin", "url", "photo", "added", "model_id", "generation_id",
-                 "modification_id", "fuel_type", "engine", "sold_date", "updated", "dealer", "tech_checked")
+                 "modification_id", "fuel_type", "engine", "sold_date", "updated", "dealer", "tech_checked", "first_time")
 
 
 class Monitor:
@@ -631,6 +632,15 @@ class Monitor:
                and (not checked(l) or days_between(checked(l), self.today) >= self.refresh_days)]
         return [(self.check_price, l) for l in sorted(due, key=lambda l: checked(l) or "")]
 
+    def details_queue(self):
+        """Карточки, которые давно не перечитывались (или без новых полей) — по остатку лимита."""
+        days = int(self.cfg.get("details_refresh_days", 30))
+        due = [l for l in self._active() if not l.get("pending") and not l.get("missing")
+               and ("first_time" not in l or not l.get("last_checked")
+                    or days_between(l["last_checked"], self.today) >= days)]
+        due.sort(key=lambda l: ("first_time" in l, l.get("last_checked") or ""))
+        return [(self.check_price, l) for l in due]
+
     # -- prices from /average_price ------------------------------------------
     def stat_groups(self):
         """(марка, модель, год) для запросов статистики; пусто, если фильтр слишком широкий."""
@@ -788,7 +798,11 @@ def run_all(cfg, api, clock=None):
         for m in monitors:
             m.prices_from_stats()
         resolve_listing_names(api, monitors, names)
-        queues = [m.price_queue() for m in monitors]
+        queues = []
+        for m in monitors:
+            q = m.price_queue()
+            seen = {l["id"] for _, l in q}
+            queues.append(q + [(fn, l) for fn, l in m.details_queue() if l["id"] not in seen])
         while any(queues):
             for q in queues:
                 if q:

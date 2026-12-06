@@ -154,6 +154,7 @@ dialog textarea { min-height: 70px; resize: vertical; }
       <input id="q" type="search" placeholder="Поиск: город, версия, КПП…">
       <select id="year"><option value="">Все годы</option></select>
       <select id="engine"><option value="">Все двигатели</option></select>
+      <select id="hist"><option value="">Вся история</option><option value="first">Впервые на AUTO.RIA</option><option value="before">Выставлялась раньше</option><option value="old">Объявлению больше года</option></select>
       <select id="deal"><option value="">Любая цена</option><option value="-10">Ниже рынка на 10%+</option><option value="-5">Ниже рынка на 5%+</option><option value="10">Выше рынка на 10%+</option></select>
       <select id="closedKind" hidden><option value="">Продано и снято</option><option value="sold">Только «продано»</option><option value="removed">Только снятые</option></select>
     </div>
@@ -229,6 +230,7 @@ async function select(id) {
   const base = "s/" + id + "/";
   const [listings, events, daily, meta] = await Promise.all(["listings.json", "events.json", "daily.json", "meta.json"].map(n => get(base + n)));
   const L = Object.values(listings || {});
+  const maxId = Math.max(0, ...L.map(l => +l.id || 0));
   const today = ((meta || {}).updated_at || "").slice(0, 10) || new Date().toISOString().slice(0, 10);
   L.forEach(l => {
     const h = l.price_history || [];
@@ -239,6 +241,10 @@ async function select(id) {
     l.mod_name = NAMES.modifications?.[l.modification_id] || "";
     l.engine_label = [l.fuel_type || (l.fuel || "").split(",")[0], l.engine && l.engine + " л"].filter(Boolean).join(" ");
     l.sold_on = l.sold_date && l.sold_date > "1971" ? l.sold_date : l.closed_at;
+    l.pub_date = (l.added || "").slice(0, 10);
+    // Номера объявлений растут примерно на 3–4 тыс. в день: по разнице с самым новым — грубый возраст.
+    const ageDays = maxId ? (maxId - (+l.id)) / 3800 : 0;
+    l.id_age = ageDays > 365 ? "old" : ageDays > 45 ? "months" : "new";
   });
   D = { L, events: events || [], daily: daily || [], meta: meta || {}, today };
   renderHeader();
@@ -438,8 +444,9 @@ function drawCharts(active, closed) {
 
 function filtered(rows) {
   const q = $("#q").value.trim().toLowerCase(), y = $("#year").value, k = $("#closedKind").value;
-  const e = $("#engine").value, dv = $("#deal").value, dn = +dv;
+  const e = $("#engine").value, dv = $("#deal").value, dn = +dv, hv = $("#hist").value;
   return rows.filter(l => (!y || String(l.year) === y) && (!k || l.status === k) && (!e || l.engine_label === e) &&
+    (!hv || (hv === "first" ? l.first_time === true : hv === "before" ? l.first_time === false : l.id_age === "old")) &&
     (!dv || (l.deal_pct != null && (dn < 0 ? l.deal_pct <= dn : l.deal_pct >= dn))) &&
     (!q || [l.title, l.version, l.mod_name, l.gen_name, l.city, l.gearbox, l.fuel, l.drive, l.vin, l.id].join(" ").toLowerCase().includes(q)));
 }
@@ -460,7 +467,7 @@ function renderTab() {
   if (!rows.length) { w.innerHTML = `<div class="empty">Ничего не найдено</div>`; return; }
   const cell = (l, k) => {
     switch (k) {
-      case "title": return `<div class="t">${esc(l.title)}${l.gen_name ? ` <span class="v">${esc(l.gen_name)}</span>` : ""}</div><div class="v">${esc([l.mod_name || l.version, l.engine_label, l.gearbox, l.dealer ? "дилер" : ""].filter(Boolean).join(" · "))}</div>`;
+      case "title": return `<div class="t">${esc(l.title)}${l.gen_name ? ` <span class="v">${esc(l.gen_name)}</span>` : ""}${l.first_time === false ? ` <span class="pill" title="По VIN эта машина уже выставлялась на AUTO.RIA">продавалась раньше</span>` : ""}${l.id_age === "old" ? ` <span class="pill" title="Номер объявления старый: оно создано больше года назад (оценка по номеру)">давнее</span>` : ""}</div><div class="v">${esc([l.mod_name || l.version, l.engine_label, l.gearbox, l.dealer ? "дилер" : ""].filter(Boolean).join(" · "))}</div>`;
       case "deal_pct": {
         if (l.deal_pct == null) return `<span class="v">—</span>`;
         const c = l.deal_pct <= -5 ? "good" : l.deal_pct >= 5 ? "bad" : "mid";
@@ -488,10 +495,14 @@ function renderTab() {
     const nx = tr.nextElementSibling;
     if (nx && nx.classList.contains("detail")) return nx.remove();
     const l = D.L.find(x => x.id === tr.dataset.id), h = l.price_history || [];
-    const extra = [l.fair_price && `оценка рынка: ${usd(l.fair_price)} (${l.deal_pct > 0 ? "+" : ""}${l.deal_pct}%)`,
+    const ageTxt = { old: "больше года", months: "несколько месяцев", new: "до полутора месяцев" }[l.id_age];
+    const extra = [l.pub_date && `опубликовано или продлено: ${dfmt(l.pub_date)}`,
+      l.first_time === true ? "впервые на AUTO.RIA" : l.first_time === false ? "уже выставлялась на AUTO.RIA раньше" : "",
+      `возраст объявления по номеру: ${ageTxt} (примерно)`,
+      l.fair_price && `оценка рынка: ${usd(l.fair_price)} (${l.deal_pct > 0 ? "+" : ""}${l.deal_pct}%)`,
       l.gen_name && `поколение: ${l.gen_name}`, l.mod_name && `модификация: ${l.mod_name}`,
       l.dealer ? "продаёт дилер" : "частник", l.tech_checked && "техсостояние проверено",
-      l.updated && `продавец обновлял: ${dfmt(l.updated.slice(0, 10))}`, l.vin && `VIN ${l.vin}`, l.drive && `привод: ${l.drive}`, `впервые: ${dfmt(l.first_seen)}`, l.relisted_from && `перевыставлено (было #${l.relisted_from})`, l.reason, `ID ${l.id}`].filter(Boolean);
+      l.updated && `продавец обновлял: ${dfmt(l.updated.slice(0, 10))}`, l.vin && `VIN ${l.vin}`, l.drive && `привод: ${l.drive}`, `мы впервые увидели: ${dfmt(l.first_seen)}`, l.relisted_from && `перевыставлено (было #${l.relisted_from})`, l.reason, `ID ${l.id}`].filter(Boolean);
     const d = document.createElement("tr"); d.className = "detail";
     d.innerHTML = `<td colspan="${cols.length}"><div class="hist"><b>История цены:</b> ${h.map(([dt, p]) => `<span>${dfmt(dt)}: ${usd(p)}</span>`).join("") || "—"}</div><div class="hist" style="margin-top:4px">${extra.map(esc).map(s => `<span>${s}</span>`).join("")}</div></td>`;
     tr.after(d);
@@ -511,7 +522,7 @@ function renderEvents(w) {
 }
 
 document.querySelectorAll(".tab").forEach(b => b.onclick = () => { tab = b.dataset.tab; renderTab(); });
-["#q", "#year", "#closedKind", "#engine", "#deal"].forEach(s => $(s).addEventListener("input", () => D && renderTab()));
+["#q", "#year", "#closedKind", "#engine", "#deal", "#hist"].forEach(s => $(s).addEventListener("input", () => D && renderTab()));
 matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => D && !$("#dash").hidden && render());
 boot();
 </script>
