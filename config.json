@@ -14,5 +14,10 @@
    "added": "2026-11-18"
   }
  ],
- "repo": "kk88-dev/car-market-monitor"
+ "repo": "kk88-dev/car-market-monitor",
+ "archive": {
+  "enabled": false,
+  "photos": 8,
+  "big_main": true
+ }
 }

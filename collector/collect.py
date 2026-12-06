@@ -465,6 +465,33 @@ def describe(params, names=None):
     return out
 
 
+# ------------------------------------------------------------------ archive
+
+
+def download(url, path):
+    """Скачивает файл с CDN AUTO.RIA (это не запрос к API и в лимит не входит)."""
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": "car-market-monitor/1.0"})
+        with urllib.request.urlopen(req, timeout=20) as r:
+            data = r.read()
+        if r.status == 200 and data[:2] == b"\xff\xd8":
+            os.makedirs(os.path.dirname(path), exist_ok=True)
+            with open(path, "wb") as f:
+                f.write(data)
+            return True
+    except Exception as e:  # noqa: BLE001
+        log("фото не скачалось:", url, str(e)[:80])
+    return False
+
+
+def photo_urls(seo_link, ids, size):
+    """seoLinkM вида .../mercedes-benz_gle-class__666538444m.jpg -> ссылки на другие фото."""
+    if not seo_link or "__" not in seo_link:
+        return []
+    prefix = seo_link.rsplit("__", 1)[0] + "__"
+    return [f"{prefix}{pid}{size}.jpg" for pid in ids]
+
+
 # -------------------------------------------------------------- the monitor
 
 
@@ -490,6 +517,62 @@ class Monitor:
         self.refresh_days = int(cfg.get("price_refresh_days", 3))
         self.missing_checks = int(cfg.get("missing_checks_before_hidden", 3))
         self.params, self.unknown = build_search_params(search)
+        self.archive = cfg.get("archive") or {}
+
+    # -- archive ------------------------------------------------------------
+    def archive_card(self, l, j=None):
+        """Сохраняет описание, характеристики и фото машины, пока объявление живо."""
+        if not self.archive.get("enabled"):
+            return
+        cdir = os.path.join(self.dir, "cars")
+        card = load_json(f"{l['id']}.json", {}, cdir)
+        if j is not None:
+            ad = j.get("autoData") or {}
+            desc = (ad.get("description") or "").strip()
+            card.update({k: v for k, v in {
+                "title": l.get("title"), "version": l.get("version"), "year": l.get("year"),
+                "mileage": l.get("mileage"), "price": l.get("price"), "fuel": l.get("fuel"),
+                "gearbox": l.get("gearbox"), "drive": l.get("drive"), "city": l.get("city"),
+                "region": (j.get("stateData") or {}).get("regionName"),
+                "color": (j.get("color") or {}).get("name"), "vin": l.get("vin"),
+                "plate": j.get("plateNumber"), "url": l.get("url"), "added": l.get("added"),
+                "dealer": ((j.get("dealer") or {}).get("name") or None),
+                "photo_count": (j.get("photoData") or {}).get("count"),
+            }.items() if v not in (None, "")})
+            if desc:
+                card["description"] = desc
+            card.setdefault("saved_at", self.today)
+            card["updated_at"] = self.today
+            pd = j.get("photoData") or {}
+            seo, ids = pd.get("seoLinkM") or l.get("photo"), list(pd.get("all") or [])
+        else:
+            # Машина уже ушла: доступно только главное фото по сохранённой ссылке.
+            seo, ids = l.get("photo"), []
+            if l.get("photo") and "__" in l["photo"]:
+                ids = [re.sub(r"\D", "", l["photo"].rsplit("__", 1)[1])]
+            card.setdefault("saved_at", self.today)
+            card.setdefault("note", "Машина ушла до включения архива: описание не сохранено.")
+        if not card.get("photos") and seo and ids:
+            n = int(self.archive.get("photos", 8))
+            pdir = os.path.join(self.dir, "photos", l["id"])
+            saved = []
+            for k, url in enumerate(photo_urls(seo, ids[:n], "m")):
+                if download(url, os.path.join(pdir, f"{k}.jpg")):
+                    saved.append(f"photos/{l['id']}/{k}.jpg")
+            if saved and self.archive.get("big_main", True):
+                if download(photo_urls(seo, ids[:1], "f")[0], os.path.join(pdir, "main.jpg")):
+                    card["main"] = f"photos/{l['id']}/main.jpg"
+            card["photos"] = saved
+        save_json(f"{l['id']}.json", card, cdir)
+        l["card"] = True
+
+    def backfill_closed_cards(self):
+        """Для уже ушедших машин без карточки — главное фото по старой ссылке (без запросов к API)."""
+        if not self.archive.get("enabled"):
+            return
+        for l in self.listings.values():
+            if l["status"] in ("sold", "removed") and not l.get("card"):
+                self.archive_card(l)
 
     # -- events -----------------------------------------------------------
     def event(self, kind, l, **extra):
@@ -579,6 +662,7 @@ class Monitor:
             return
         d = parse_info(l["id"], j)
         self.apply_details(l, d)
+        self.archive_card(l, j)
         origin = self.find_relist_origin(l)
         if origin:
             prev_status = origin["status"]
@@ -596,6 +680,7 @@ class Monitor:
             return
         d = parse_info(l["id"], j)
         self.apply_details(l, d)
+        self.archive_card(l, j)
         if d["is_sold"]:
             self.close(l, "sold", "отмечено «продано»")
         elif d["archived"] or (d["status_id"] not in (None, 0, "0")):
@@ -612,6 +697,7 @@ class Monitor:
             return
         d = parse_info(l["id"], j)
         self.apply_details(l, d)
+        self.archive_card(l, j)
         if d["is_sold"]:
             self.close(l, "sold", "отмечено «продано»")
 
@@ -636,9 +722,10 @@ class Monitor:
         """Карточки, которые давно не перечитывались (или без новых полей) — по остатку лимита."""
         days = int(self.cfg.get("details_refresh_days", 30))
         due = [l for l in self._active() if not l.get("pending") and not l.get("missing")
-               and ("first_time" not in l or not l.get("last_checked")
+               and ("first_time" not in l or (self.archive.get("enabled") and not l.get("card"))
+                    or not l.get("last_checked")
                     or days_between(l["last_checked"], self.today) >= days)]
-        due.sort(key=lambda l: ("first_time" in l, l.get("last_checked") or ""))
+        due.sort(key=lambda l: ("first_time" in l and bool(l.get("card")), l.get("last_checked") or ""))
         return [(self.check_price, l) for l in due]
 
     # -- prices from /average_price ------------------------------------------
@@ -814,6 +901,7 @@ def run_all(cfg, api, clock=None):
         log("API ответил 429 (лимит), продолжу в следующий запуск")
     finally:
         for m in monitors:
+            m.backfill_closed_cards()
             m.finish(names)
         save_json("budget.json", api.meta)
         write_index(cfg, names)

@@ -20,6 +20,9 @@ jobs:
       github.event.issue.user.login == github.repository_owner &&
       (startsWith(github.event.issue.title, '[add]') || startsWith(github.event.issue.title, '[remove]'))
     runs-on: ubuntu-latest
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -48,3 +51,8 @@ jobs:
         run: |
           gh issue close ${{ github.event.issue.number }} -R ${{ github.repository }} --comment "$(cat comment.md)"
           gh workflow run collect.yml -R ${{ github.repository }}
+      - name: Выложить дашборд на Cloudflare Pages
+        if: env.CLOUDFLARE_API_TOKEN != ''
+        run: |
+          npx --yes wrangler@3 pages project create car-market-monitor --production-branch=main > /dev/null 2>&1 || true
+          npx --yes wrangler@3 pages deploy docs --project-name=car-market-monitor --branch=main --commit-dirty=true

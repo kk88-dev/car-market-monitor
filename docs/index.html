@@ -110,6 +110,16 @@ dialog textarea { min-height: 70px; resize: vertical; }
 .preview ul { margin: 6px 0 0; padding-left: 18px; }
 .note { color: var(--muted); font-size: 12.5px; margin-top: 10px; }
 .row-end { display: flex; gap: 8px; justify-content: flex-end; margin-top: 16px; flex-wrap: wrap; }
+#carDlg { width: min(860px, calc(100vw - 24px)); max-height: calc(100vh - 32px); padding: 0; }
+#carDlg .head { display: flex; justify-content: space-between; gap: 12px; padding: 16px 18px 8px; position: sticky; top: 0; background: var(--surface); z-index: 1; }
+#carDlg .body { padding: 0 18px 18px; }
+.gal-main { width: 100%; max-height: 55vh; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 10px; background: var(--bg); display: block; }
+.thumbs { display: flex; gap: 6px; overflow-x: auto; margin-top: 6px; }
+.thumbs img { width: 84px; height: 56px; object-fit: cover; border-radius: 6px; cursor: pointer; opacity: .7; flex: none; }
+.thumbs img[aria-current="true"] { opacity: 1; outline: 2px solid var(--s1); }
+.specs { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 8px 16px; margin: 14px 0; font-size: 14px; }
+.specs div span { display: block; color: var(--muted); font-size: 12px; }
+.desc { white-space: pre-wrap; font-size: 14px; line-height: 1.5; background: var(--bg); border-radius: 10px; padding: 12px; }
 .foot { color: var(--muted); font-size: 12.5px; margin-top: 24px; }
 @media (max-width: 560px) {
   .kpi .value { font-size: 23px; }
@@ -161,6 +171,11 @@ dialog textarea { min-height: 70px; resize: vertical; }
     <div class="tablewrap" id="tablewrap"></div>
   </section>
   </div>
+
+  <dialog id="carDlg">
+    <div class="head"><div><h2 id="carTitle" style="margin:0;font-size:18px"></h2><div class="sub" id="carSub"></div></div><button class="btn" id="carClose">Закрыть</button></div>
+    <div class="body" id="carBody"></div>
+  </dialog>
 
   <dialog id="addDlg">
     <h2>Новый поиск</h2>
@@ -350,6 +365,8 @@ function updatePreview() {
   $("#addGo").disabled = !ok || !repoSlug();
 }
 $("#addUrl").addEventListener("input", updatePreview);
+$("#carClose").onclick = () => $("#carDlg").close();
+$("#carDlg").addEventListener("click", e => { if (e.target.id === "carDlg") $("#carDlg").close(); });
 $("#addCancel").onclick = () => $("#addDlg").close();
 $("#addGo").onclick = () => {
   const url = $("#addUrl").value.trim(), name = $("#addName").value.trim();
@@ -461,7 +478,7 @@ function renderTab() {
   const rows = filtered(D.L.filter(l => tab === "active" ? l.status === "active" : (l.status === "sold" || l.status === "removed")));
   const cols = tab === "active"
     ? [["title", "Машина"], ["year", "Год", 1], ["mileage", "Пробег", 1], ["city", "Город"], ["price", "Цена", 1], ["deal_pct", "К рынку", 1], ["change", "Изм. цены", 1], ["days", "Дней в продаже", 1], ["url", ""]]
-    : [["title", "Машина"], ["year", "Год", 1], ["mileage", "Пробег", 1], ["city", "Город"], ["price", "Посл. цена", 1], ["change", "Снижение", 1], ["days_on_market", "Дней на рынке", 1], ["sold_on", "Ушла", 1], ["status", "Как"]];
+    : [["title", "Машина"], ["year", "Год", 1], ["mileage", "Пробег", 1], ["city", "Город"], ["price", "Посл. цена", 1], ["change", "Снижение", 1], ["days_on_market", "Дней на рынке", 1], ["sold_on", "Ушла", 1], ["status", "Как"], ["url", ""]];
   const [sk, sd] = sort[tab];
   rows.sort((a, b) => { const x = a[sk] ?? -Infinity, y = b[sk] ?? -Infinity; return (x > y ? 1 : x < y ? -1 : 0) * (sd === "asc" ? 1 : -1); });
   if (!rows.length) { w.innerHTML = `<div class="empty">Ничего не найдено</div>`; return; }
@@ -492,21 +509,41 @@ function renderTab() {
   });
   w.querySelectorAll("tr.row").forEach(tr => tr.onclick = e => {
     if (e.target.closest("a")) return;
-    const nx = tr.nextElementSibling;
-    if (nx && nx.classList.contains("detail")) return nx.remove();
-    const l = D.L.find(x => x.id === tr.dataset.id), h = l.price_history || [];
-    const ageTxt = { old: "больше года", months: "несколько месяцев", new: "до полутора месяцев" }[l.id_age];
-    const extra = [l.pub_date && `опубликовано или продлено: ${dfmt(l.pub_date)}`,
-      l.first_time === true ? "впервые на AUTO.RIA" : l.first_time === false ? "уже выставлялась на AUTO.RIA раньше" : "",
-      `возраст объявления по номеру: ${ageTxt} (примерно)`,
-      l.fair_price && `оценка рынка: ${usd(l.fair_price)} (${l.deal_pct > 0 ? "+" : ""}${l.deal_pct}%)`,
-      l.gen_name && `поколение: ${l.gen_name}`, l.mod_name && `модификация: ${l.mod_name}`,
-      l.dealer ? "продаёт дилер" : "частник", l.tech_checked && "техсостояние проверено",
-      l.updated && `продавец обновлял: ${dfmt(l.updated.slice(0, 10))}`, l.vin && `VIN ${l.vin}`, l.drive && `привод: ${l.drive}`, `мы впервые увидели: ${dfmt(l.first_seen)}`, l.relisted_from && `перевыставлено (было #${l.relisted_from})`, l.reason, `ID ${l.id}`].filter(Boolean);
-    const d = document.createElement("tr"); d.className = "detail";
-    d.innerHTML = `<td colspan="${cols.length}"><div class="hist"><b>История цены:</b> ${h.map(([dt, p]) => `<span>${dfmt(dt)}: ${usd(p)}</span>`).join("") || "—"}</div><div class="hist" style="margin-top:4px">${extra.map(esc).map(s => `<span>${s}</span>`).join("")}</div></td>`;
-    tr.after(d);
+    openCar(D.L.find(x => x.id === tr.dataset.id));
   });
+}
+
+async function openCar(l) {
+  const card = (l.card && await get(`s/${CUR.id}/cars/${l.id}.json`)) || {};
+  const base = `data/s/${CUR.id}/`, h = l.price_history || [];
+  const photos = card.photos || [];
+  const big = card.main ? [card.main, ...photos.slice(1)] : photos;
+  $("#carTitle").textContent = `${l.title || card.title || "Машина"} ${l.year || ""}`;
+  const st = l.status === "active" ? `в продаже ${fmt(l.days)} дн.` : `${l.status === "sold" ? "продана" : "снята"} ${dfmt(l.sold_on)} · на рынке ${fmt(l.days_on_market)} дн.`;
+  $("#carSub").innerHTML = `${usd(l.price)} · ${esc(st)}` + (l.url && l.url !== "#" ? ` · <a class="ext" href="${esc(l.url)}" target="_blank" rel="noopener">объявление на AUTO.RIA ↗</a>` : "");
+  const spec = [
+    ["Пробег", km(l.mileage)], ["Двигатель", l.mod_name || l.engine_label || l.fuel], ["КПП", l.gearbox], ["Привод", l.drive],
+    ["Поколение", l.gen_name], ["Цвет", card.color], ["Город", [l.city, card.region && card.region + " обл."].filter(Boolean).join(", ")],
+    ["Продавец", card.dealer ? "дилер " + card.dealer : (l.dealer ? "дилер" : "частник")], ["VIN", l.vin], ["Госномер", card.plate],
+    ["Оценка рынка", l.fair_price ? `${usd(l.fair_price)} (${l.deal_pct > 0 ? "+" : ""}${l.deal_pct}%)` : ""],
+    ["На AUTO.RIA", l.first_time === true ? "впервые" : l.first_time === false ? "выставлялась раньше" : ""],
+    ["Опубликовано / продлено", l.pub_date && dfmt(l.pub_date)], ["Мы впервые увидели", dfmt(l.first_seen)],
+    ["Как ушла", l.reason], ["Перевыставление", l.relisted_from && "было #" + l.relisted_from], ["ID", l.id],
+  ].filter(([, v]) => v && v !== "—");
+  $("#carBody").innerHTML =
+    (big.length ? `<img class="gal-main" id="galMain" src="${base + esc(big[0])}" alt=""><div class="thumbs">${photos.map((p, i) => `<img src="${base + esc(p)}" data-i="${i}" alt="" aria-current="${i === 0}">`).join("")}</div>`
+      : `<div class="empty">Фото не сохранены${l.card ? "" : " — машина попала в базу до включения архива"}.</div>`) +
+    `<div class="specs">${spec.map(([k, v]) => `<div><span>${k}</span>${esc(v)}</div>`).join("")}</div>` +
+    `<div class="hist" style="margin-bottom:12px"><b>История цены:</b> ${h.map(([d, p]) => `<span>${dfmt(d)}: ${usd(p)}</span>`).join("") || "—"}</div>` +
+    (card.description ? `<h3 style="font-size:15px;margin:0 0 6px">Описание продавца</h3><div class="desc">${esc(card.description)}</div>`
+      : `<div class="note">${esc(card.note || "Описание ещё не сохранено: оно появится при следующем чтении карточки, пока машина в продаже.")}</div>`) +
+    (card.saved_at ? `<div class="note">Сохранено в архив: ${dfmt(card.saved_at)}${card.photo_count ? ` · фото в объявлении: ${card.photo_count}, сохранено: ${photos.length}` : ""}</div>` : "");
+  $("#carBody").querySelectorAll(".thumbs img").forEach(t => t.onclick = () => {
+    $("#galMain").src = base + (t.dataset.i === "0" && card.main ? card.main : photos[+t.dataset.i]);
+    $("#carBody").querySelectorAll(".thumbs img").forEach(x => x.setAttribute("aria-current", x === t));
+  });
+  $("#carDlg").showModal();
+  $("#carDlg").scrollTop = 0;
 }
 
 function renderEvents(w) {
