@@ -3874,5 +3874,120 @@
   "title": "Mercedes-Benz GLE-Class",
   "type": "sold",
   "year": 2016
+ },
+ {
+  "date": "2026-12-11",
+  "id": "40780857",
+  "origin": "40645323",
+  "origin_status": "removed",
+  "price": 25750,
+  "title": "Mercedes-Benz GLE-Class",
+  "type": "relist",
+  "year": 2017
+ },
+ {
+  "date": "2026-12-11",
+  "days": 21,
+  "id": "39896792",
+  "price": 24399,
+  "reason": "снято с продажи",
+  "title": "Mercedes-Benz GLE-Class",
+  "type": "removed",
+  "year": 2015
+ },
+ {
+  "date": "2026-12-11",
+  "days": 21,
+  "id": "40547364",
+  "price": 43777,
+  "reason": "снято с продажи",
+  "title": "Mercedes-Benz GLE-Class Coupe",
+  "type": "removed",
+  "year": 2016
+ },
+ {
+  "date": "2026-12-11",
+  "days": 21,
+  "id": "40551287",
+  "price": 44500,
+  "reason": "снято с продажи",
+  "title": "Mercedes-Benz GLE-Class",
+  "type": "removed",
+  "year": 2018
+ },
+ {
+  "date": "2026-12-11",
+  "days": 21,
+  "id": "40671976",
+  "price": 27900,
+  "reason": "снято с продажи",
+  "title": "Mercedes-Benz GLE-Class",
+  "type": "removed",
+  "year": 2016
+ },
+ {
+  "date": "2026-12-11",
+  "days": 14,
+  "id": "40727328",
+  "price": 43800,
+  "reason": "отмечено «продано»",
+  "title": "Mercedes-Benz GLE-Class",
+  "type": "sold",
+  "year": 2018
+ },
+ {
+  "date": "2026-12-11",
+  "diff": -3000,
+  "id": "38424362",
+  "new": 25500,
+  "old": 28500,
+  "price": 28500,
+  "title": "Mercedes-Benz GLE-Class",
+  "type": "price",
+  "year": 2017
+ },
+ {
+  "date": "2026-12-11",
+  "diff": -600,
+  "id": "40134357",
+  "new": 26900,
+  "old": 27500,
+  "price": 27500,
+  "title": "Mercedes-Benz GLE-Class",
+  "type": "price",
+  "year": 2018
+ },
+ {
+  "date": "2026-12-11",
+  "diff": -1000,
+  "id": "40583589",
+  "new": 44000,
+  "old": 45000,
+  "price": 45000,
+  "title": "Mercedes-Benz GLE-Class Coupe",
+  "type": "price",
+  "year": 2018
+ },
+ {
+  "date": "2026-12-11",
+  "diff": -400,
+  "id": "40701966",
+  "new": 25600,
+  "old": 26000,
+  "price": 26000,
+  "title": "Mercedes-Benz GLE-Class",
+  "type": "price",
+  "year": 2018
+ },
+ {
+  "date": "2026-12-11",
+  "diff": -1500,
+  "id": "40745146",
+  "new": 24000,
+  "old": 25500,
+  "price": 25500,
+  "title": "Mercedes-Benz GLE-Class",
+  "type": "price",
+  "year": 2016
  }
 ]
