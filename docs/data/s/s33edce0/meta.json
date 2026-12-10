@@ -10,7 +10,7 @@
  "last_search": "2026-12-10",
  "last_search_count": 172,
  "last_stats": "2026-12-10",
- "model_error_pct": 10.8,
+ "model_error_pct": 10.7,
  "price_stats": {
   "45217:2015": {
    "mean": 29914.63157894737,
@@ -155,5 +155,5 @@
  "stats_trusted": true,
  "title": "Mercedes-Benz GLE-Class, GLE-Class Coupe, 2015–2018",
  "unknown_filters": [],
- "updated_at": "2026-12-10T00:24+02:00"
+ "updated_at": "2026-12-10T03:51+02:00"
 }

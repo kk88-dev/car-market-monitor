@@ -3864,5 +3864,15 @@
   "title": "Mercedes-Benz GLE-Class Coupe",
   "type": "price",
   "year": 2016
+ },
+ {
+  "date": "2026-12-10",
+  "days": 21,
+  "id": "40373184",
+  "price": 28100,
+  "reason": "отмечено «продано»",
+  "title": "Mercedes-Benz GLE-Class",
+  "type": "sold",
+  "year": 2016
  }
 ]
