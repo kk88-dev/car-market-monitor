@@ -3989,5 +3989,46 @@
   "title": "Mercedes-Benz GLE-Class",
   "type": "price",
   "year": 2016
+ },
+ {
+  "date": "2026-12-12",
+  "id": "40279005",
+  "price": 45999,
+  "title": "Mercedes-Benz GLE-Class Coupe",
+  "type": "back",
+  "year": 2018
+ },
+ {
+  "date": "2026-12-12",
+  "diff": -200,
+  "id": "37091091",
+  "new": 26300,
+  "old": 26500,
+  "price": 26500,
+  "title": "Mercedes-Benz GLE-Class",
+  "type": "price",
+  "year": 2015
+ },
+ {
+  "date": "2026-12-12",
+  "diff": -600,
+  "id": "38424362",
+  "new": 24900,
+  "old": 25500,
+  "price": 25500,
+  "title": "Mercedes-Benz GLE-Class",
+  "type": "price",
+  "year": 2017
+ },
+ {
+  "date": "2026-12-12",
+  "diff": -200,
+  "id": "40775860",
+  "new": 24300,
+  "old": 24500,
+  "price": 24500,
+  "title": "Mercedes-Benz GLE-Class",
+  "type": "price",
+  "year": 2016
  }
 ]
