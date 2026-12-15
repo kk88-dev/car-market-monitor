@@ -4433,5 +4433,112 @@
   "title": "Mercedes-Benz GLE-Class Coupe",
   "type": "price",
   "year": 2016
+ },
+ {
+  "date": "2026-12-16",
+  "id": "40552280",
+  "price": 16100,
+  "title": "Mercedes-Benz GLE-Class",
+  "type": "back",
+  "year": 2018
+ },
+ {
+  "date": "2026-12-16",
+  "id": "40678192",
+  "price": 33030,
+  "title": "Mercedes-Benz GLE-Class",
+  "type": "back",
+  "year": 2018
+ },
+ {
+  "date": "2026-12-16",
+  "id": "40557957",
+  "price": 42800,
+  "title": "Mercedes-Benz GLE-Class",
+  "type": "back",
+  "year": 2016
+ },
+ {
+  "date": "2026-12-16",
+  "id": "36875320",
+  "price": 23700,
+  "title": "Mercedes-Benz GLE-Class",
+  "type": "new",
+  "year": 2016
+ },
+ {
+  "date": "2026-12-16",
+  "days": 26,
+  "id": "40688378",
+  "price": 27990,
+  "reason": "снято с продажи",
+  "title": "Mercedes-Benz GLE-Class",
+  "type": "removed",
+  "year": 2016
+ },
+ {
+  "date": "2026-12-16",
+  "days": 26,
+  "id": "40690173",
+  "price": 37000,
+  "reason": "снято с продажи",
+  "title": "Mercedes-Benz GLE-Class",
+  "type": "removed",
+  "year": 2018
+ },
+ {
+  "date": "2026-12-16",
+  "diff": -3000,
+  "id": "38721492",
+  "new": 25000,
+  "old": 28000,
+  "price": 28000,
+  "title": "Mercedes-Benz GLE-Class",
+  "type": "price",
+  "year": 2016
+ },
+ {
+  "date": "2026-12-16",
+  "diff": 1000,
+  "id": "40232085",
+  "new": 18900,
+  "old": 17900,
+  "price": 17900,
+  "title": "Mercedes-Benz GLE-Class",
+  "type": "price",
+  "year": 2016
+ },
+ {
+  "date": "2026-12-16",
+  "diff": -1040,
+  "id": "40678192",
+  "new": 31990,
+  "old": 33030,
+  "price": 33030,
+  "title": "Mercedes-Benz GLE-Class",
+  "type": "price",
+  "year": 2018
+ },
+ {
+  "date": "2026-12-16",
+  "diff": -500,
+  "id": "40765351",
+  "new": 22500,
+  "old": 23000,
+  "price": 23000,
+  "title": "Mercedes-Benz GLE-Class Coupe",
+  "type": "price",
+  "year": 2016
+ },
+ {
+  "date": "2026-12-16",
+  "diff": -300,
+  "id": "40775860",
+  "new": 24000,
+  "old": 24300,
+  "price": 24300,
+  "title": "Mercedes-Benz GLE-Class",
+  "type": "price",
+  "year": 2016
  }
 ]
