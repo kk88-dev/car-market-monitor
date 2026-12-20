@@ -4920,5 +4920,16 @@
   "title": "Mercedes-Benz GLE-Class Coupe",
   "type": "sold",
   "year": 2018
+ },
+ {
+  "date": "2026-12-20",
+  "diff": -400,
+  "id": "40765351",
+  "new": 21800,
+  "old": 22200,
+  "price": 22200,
+  "title": "Mercedes-Benz GLE-Class Coupe",
+  "type": "price",
+  "year": 2016
  }
 ]

@@ -4,13 +4,13 @@
   "day_allowance": 34,
   "month": "2026-12",
   "recent": [
-   1797787194.264075,
-   1797787195.212622,
-   1797787196.236717,
-   1797787197.228557
+   1797802515.894825,
+   1797802516.518833,
+   1797802517.211768,
+   1797802517.883022
   ],
-  "used_day": 25,
-  "used_month": 564
+  "used_day": 29,
+  "used_month": 568
  },
  "monthly_limit": 1000,
  "repo": "kk88-dev/car-market-monitor",
@@ -30,7 +30,7 @@
    "search_url": "https://auto.ria.com/uk/search/?search_type=1&category=1&all[0].any[0].brand=48&all[0].any[0].any[0].model=45217&all[0].any[0].any[1].model=67474&all[0].any[0].year[0]=2015&all[0].any[0].year[1]=2018&all[1].any[0].fuel[0]=1&all[1].any[0].fuel[1]=4&all[1].any[0].fuel[2]=3&all[1].any[0].fuel[3]=8&abroad=0&customs_cleared=1",
    "title": "Mercedes-Benz GLE-Class, GLE-Class Coupe, 2015–2018",
    "unknown_filters": [],
-   "updated_at": "2026-12-20T19:19+02:00"
+   "updated_at": "2026-12-20T23:35+02:00"
   }
  ]
 }
