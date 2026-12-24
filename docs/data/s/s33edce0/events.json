@@ -5304,5 +5304,16 @@
   "title": "Mercedes-Benz GLE-Class",
   "type": "price",
   "year": 2018
+ },
+ {
+  "date": "2026-12-24",
+  "diff": -200,
+  "id": "40552280",
+  "new": 15900,
+  "old": 16100,
+  "price": 16100,
+  "title": "Mercedes-Benz GLE-Class",
+  "type": "price",
+  "year": 2018
  }
 ]
