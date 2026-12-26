@@ -2,7 +2,7 @@
  "32245667": {
   "added": "2026-12-06 05:01:18",
   "city": "Полтава",
-  "deal_pct": 12.8,
+  "deal_pct": 12.7,
   "dealer": false,
   "drive": "Задній",
   "engine": "3.5",
@@ -15,7 +15,7 @@
   "generation_id": 200,
   "id": "32245667",
   "last_checked": "2026-12-06",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 91000,
   "missing": 0,
@@ -23,7 +23,7 @@
   "pending": false,
   "photo": "https://cdn1.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__441919521m.jpg",
   "price": 30000,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-19",
@@ -41,7 +41,7 @@
  "33392219": {
   "added": "2026-11-21 18:01:06",
   "city": "Львів",
-  "deal_pct": 38.0,
+  "deal_pct": 38.1,
   "dealer": false,
   "drive": "Повний",
   "engine": "3.0",
@@ -53,7 +53,7 @@
   "gearbox": "Автомат",
   "id": "33392219",
   "last_checked": "2026-12-06",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 23000,
   "missing": 0,
@@ -61,7 +61,7 @@
   "pending": false,
   "photo": "https://cdn3.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__468558643m.jpg",
   "price": 60000,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-19",
@@ -92,7 +92,7 @@
   "generation_id": 201,
   "id": "33541288",
   "last_checked": "2026-12-06",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 180000,
   "missing": 0,
@@ -101,7 +101,7 @@
   "pending": false,
   "photo": "https://cdn4.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__663553579m.jpg",
   "price": 38500,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-19",
@@ -119,11 +119,11 @@
  "34210909": {
   "added": "2026-12-01 16:01:07",
   "city": "Дніпро (Дніпропетровськ)",
-  "deal_pct": 6.2,
+  "deal_pct": 6.4,
   "dealer": false,
   "drive": "Повний",
   "engine": "3.0",
-  "fair_price": 46600,
+  "fair_price": 46500,
   "first_seen": "2026-11-19",
   "first_time": false,
   "fuel": "Бензин, 3 л.",
@@ -132,7 +132,7 @@
   "generation_id": 19338,
   "id": "34210909",
   "last_checked": "2026-12-06",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 39000,
   "missing": 0,
@@ -140,7 +140,7 @@
   "pending": false,
   "photo": "https://cdn1.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class-coupe__559164206m.jpg",
   "price": 49500,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-19",
@@ -158,11 +158,11 @@
  "34511975": {
   "added": "2026-11-09 12:01:37",
   "city": "Дніпро (Дніпропетровськ)",
-  "deal_pct": 30.4,
+  "deal_pct": 30.5,
   "dealer": false,
   "drive": "Повний",
   "engine": "3.0",
-  "fair_price": 42200,
+  "fair_price": 42100,
   "first_seen": "2026-11-19",
   "first_time": true,
   "fuel": "Бензин, 3 л.",
@@ -171,7 +171,7 @@
   "generation_id": 201,
   "id": "34511975",
   "last_checked": "2026-12-06",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 40000,
   "missing": 0,
@@ -180,7 +180,7 @@
   "pending": false,
   "photo": "https://cdn2.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__496820747m.jpg",
   "price": 55000,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-19",
@@ -198,7 +198,7 @@
  "34691948": {
   "added": "2026-12-01 03:01:45",
   "city": "Дніпро (Дніпропетровськ)",
-  "deal_pct": 16.0,
+  "deal_pct": 15.9,
   "dealer": false,
   "drive": "Повний",
   "engine": "3.5",
@@ -211,7 +211,7 @@
   "generation_id": 200,
   "id": "34691948",
   "last_checked": "2026-12-06",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 131000,
   "missing": 0,
@@ -220,7 +220,7 @@
   "pending": false,
   "photo": "https://cdn2.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__501538092m.jpg",
   "price": 26100,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-19",
@@ -251,7 +251,7 @@
   "generation_id": 200,
   "id": "35216057",
   "last_checked": "2026-12-06",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 41000,
   "missing": 0,
@@ -259,7 +259,7 @@
   "pending": false,
   "photo": "https://cdn0.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__514731925m.jpg",
   "price": 31000,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-19",
@@ -277,11 +277,11 @@
  "35465344": {
   "added": "2026-11-26 03:01:09",
   "city": "Київ",
-  "deal_pct": 13.5,
+  "deal_pct": 13.4,
   "dealer": false,
   "drive": "Повний",
   "engine": "3.5",
-  "fair_price": 26400,
+  "fair_price": 26500,
   "first_seen": "2026-11-19",
   "first_time": false,
   "fuel": "Бензин, 3.5 л.",
@@ -289,7 +289,7 @@
   "gearbox": "Автомат",
   "id": "35465344",
   "last_checked": "2026-12-06",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 94000,
   "missing": 0,
@@ -297,7 +297,7 @@
   "pending": false,
   "photo": "https://cdn1.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__521196196m.jpg",
   "price": 30000,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-19",
@@ -315,7 +315,7 @@
  "36046582": {
   "added": "2026-12-01 07:02:43",
   "city": "Стрий",
-  "deal_pct": 8.7,
+  "deal_pct": 8.6,
   "dealer": false,
   "drive": "Повний",
   "engine": "3.5",
@@ -328,7 +328,7 @@
   "generation_id": 200,
   "id": "36046582",
   "last_checked": "2026-12-06",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 121000,
   "missing": 0,
@@ -336,7 +336,7 @@
   "pending": false,
   "photo": "https://cdn1.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__536786466m.jpg",
   "price": 28900,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-19",
@@ -354,11 +354,11 @@
  "36259153": {
   "added": "2026-12-06 08:01:19",
   "city": "Київ",
-  "deal_pct": 14.4,
+  "deal_pct": 14.3,
   "dealer": false,
   "drive": "Задній",
   "engine": "3.5",
-  "fair_price": 27500,
+  "fair_price": 27600,
   "first_seen": "2026-11-19",
   "first_time": false,
   "fuel": "Бензин, 3.5 л.",
@@ -367,7 +367,7 @@
   "generation_id": 200,
   "id": "36259153",
   "last_checked": "2026-12-06",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 104000,
   "missing": 0,
@@ -375,7 +375,7 @@
   "pending": false,
   "photo": "https://cdn3.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__542491488m.jpg",
   "price": 31500,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-19",
@@ -393,11 +393,11 @@
  "36412147": {
   "added": "2026-11-30 23:01:11",
   "city": "Тернопіль",
-  "deal_pct": 51.8,
+  "deal_pct": 51.9,
   "dealer": false,
   "drive": "Повний",
   "engine": "3.0",
-  "fair_price": 37400,
+  "fair_price": 37300,
   "first_seen": "2026-11-19",
   "first_time": false,
   "fuel": "Бензин, 3 л.",
@@ -406,7 +406,7 @@
   "generation_id": 201,
   "id": "36412147",
   "last_checked": "2026-12-06",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 100000,
   "missing": 0,
@@ -415,7 +415,7 @@
   "pending": false,
   "photo": "https://cdn1.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__546694366m.jpg",
   "price": 56700,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-19",
@@ -446,7 +446,7 @@
   "generation_id": 200,
   "id": "36725975",
   "last_checked": "2026-12-06",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 90000,
   "missing": 0,
@@ -455,7 +455,7 @@
   "pending": false,
   "photo": "https://cdn4.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__663721304m.jpg",
   "price": 30000,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-19",
@@ -473,7 +473,7 @@
  "36740129": {
   "added": "2026-12-01 07:01:46",
   "city": "Івано-Франківськ",
-  "deal_pct": 32.2,
+  "deal_pct": 32.3,
   "dealer": false,
   "drive": "Повний",
   "engine": "3.0",
@@ -486,7 +486,7 @@
   "generation_id": 201,
   "id": "36740129",
   "last_checked": "2026-12-06",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 114000,
   "missing": 0,
@@ -495,7 +495,7 @@
   "pending": false,
   "photo": "https://cdn0.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__555623730m.jpg",
   "price": 48000,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-19",
@@ -517,7 +517,7 @@
   "dealer": false,
   "drive": "Повний",
   "engine": "3.0",
-  "fair_price": 31200,
+  "fair_price": 31300,
   "first_seen": "2026-11-19",
   "first_time": false,
   "fuel": "Бензин, 3 л.",
@@ -526,7 +526,7 @@
   "generation_id": 200,
   "id": "36825662",
   "last_checked": "2026-12-06",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 156000,
   "missing": 0,
@@ -535,7 +535,7 @@
   "pending": false,
   "photo": "https://cdn4.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__642601089m.jpg",
   "price": 29000,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-19",
@@ -557,11 +557,11 @@
  "36875320": {
   "added": "2026-12-15 20:48:07",
   "city": "Одеса",
-  "deal_pct": -1.8,
+  "deal_pct": -1.9,
   "dealer": false,
   "drive": "Не вказано",
   "engine": "3.5",
-  "fair_price": 24100,
+  "fair_price": 24200,
   "first_seen": "2026-12-16",
   "first_time": false,
   "fuel": "Бензин, 3.5 л.",
@@ -570,7 +570,7 @@
   "generation_id": 200,
   "id": "36875320",
   "last_checked": "2026-12-16",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-12-16",
   "mileage": 139000,
   "missing": 0,
@@ -578,7 +578,7 @@
   "pending": false,
   "photo": "https://cdn2.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__559364077m.jpg",
   "price": 23700,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-12-16",
@@ -596,7 +596,7 @@
  "36910693": {
   "added": "2026-11-08 00:01:24",
   "city": "Бориспіль",
-  "deal_pct": -13.3,
+  "deal_pct": -13.2,
   "dealer": false,
   "drive": "Повний",
   "engine": "3.0",
@@ -609,7 +609,7 @@
   "generation_id": 200,
   "id": "36910693",
   "last_checked": "2026-12-06",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 106000,
   "missing": 0,
@@ -617,7 +617,7 @@
   "pending": false,
   "photo": "https://cdn2.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__560333867m.jpg",
   "price": 30000,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-19",
@@ -639,11 +639,11 @@
  "36918699": {
   "added": "2026-11-10 13:22:20",
   "city": "Київ",
-  "deal_pct": 3.8,
+  "deal_pct": 3.7,
   "dealer": false,
   "drive": "Повний",
   "engine": "3.5",
-  "fair_price": 25500,
+  "fair_price": 25600,
   "first_seen": "2026-11-19",
   "first_time": true,
   "fuel": "Бензин, 3.5 л.",
@@ -652,7 +652,7 @@
   "generation_id": 200,
   "id": "36918699",
   "last_checked": "2026-12-06",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 111000,
   "missing": 0,
@@ -660,7 +660,7 @@
   "pending": false,
   "photo": "https://cdn3.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__560561958m.jpg",
   "price": 26499,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-19",
@@ -744,7 +744,7 @@
  "37142195": {
   "added": "2026-11-28 00:01:14",
   "city": "Київ",
-  "deal_pct": -7.5,
+  "deal_pct": -7.6,
   "dealer": false,
   "drive": "Повний",
   "engine": "3.5",
@@ -757,7 +757,7 @@
   "generation_id": 200,
   "id": "37142195",
   "last_checked": "2026-12-06",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 146000,
   "missing": 0,
@@ -765,7 +765,7 @@
   "pending": false,
   "photo": "https://cdn3.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__649684878m.jpg",
   "price": 22000,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-19",
@@ -804,7 +804,7 @@
   "generation_id": 200,
   "id": "37505863",
   "last_checked": "2026-12-06",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 93000,
   "missing": 0,
@@ -813,7 +813,7 @@
   "pending": false,
   "photo": "https://cdn1.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__576790171m.jpg",
   "price": 28900,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-19",
@@ -848,7 +848,7 @@
   "generation_id": 200,
   "id": "37524960",
   "last_checked": "2026-12-14",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-12-02",
   "mileage": 77000,
   "missing": 0,
@@ -857,7 +857,7 @@
   "pending": false,
   "photo": "https://cdn4.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__577308584m.jpg",
   "price": 35000,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-12-02",
@@ -888,7 +888,7 @@
   "generation_id": 200,
   "id": "37559915",
   "last_checked": "2026-12-06",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 115000,
   "missing": 0,
@@ -897,7 +897,7 @@
   "pending": false,
   "photo": "https://cdn0.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__578243825m.jpg",
   "price": 37500,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-19",
@@ -928,7 +928,7 @@
   "generation_id": 200,
   "id": "37785505",
   "last_checked": "2026-12-07",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 75000,
   "missing": 0,
@@ -936,7 +936,7 @@
   "pending": false,
   "photo": "https://cdn2.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__584525462m.jpg",
   "price": 29500,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-19",
@@ -954,7 +954,7 @@
  "37887889": {
   "added": "2026-11-11 13:24:32",
   "city": "Одеса",
-  "deal_pct": 9.2,
+  "deal_pct": 9.1,
   "dealer": false,
   "drive": "Повний",
   "engine": "3.0",
@@ -967,7 +967,7 @@
   "generation_id": 201,
   "id": "37887889",
   "last_checked": "2026-12-07",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 145000,
   "missing": 0,
@@ -976,7 +976,7 @@
   "pending": false,
   "photo": "https://cdn1.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__587364996m.jpg",
   "price": 32000,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-19",
@@ -994,7 +994,7 @@
  "37931991": {
   "added": "2026-11-30 10:09:09",
   "city": "Вінниця",
-  "deal_pct": -36.8,
+  "deal_pct": -36.9,
   "dealer": false,
   "drive": "Повний",
   "engine": "3.0",
@@ -1007,7 +1007,7 @@
   "generation_id": 200,
   "id": "37931991",
   "last_checked": "2026-12-13",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-12-01",
   "mileage": 230000,
   "missing": 0,
@@ -1016,7 +1016,7 @@
   "pending": false,
   "photo": "https://cdn4.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__588626299m.jpg",
   "price": 17000,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-12-01",
@@ -1047,7 +1047,7 @@
   "generation_id": 19338,
   "id": "38109602",
   "last_checked": "2026-12-07",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 155000,
   "missing": 0,
@@ -1056,7 +1056,7 @@
   "pending": false,
   "photo": "https://cdn3.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class-coupe__663856948m.jpg",
   "price": 31000,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-19",
@@ -1078,7 +1078,7 @@
  "38123877": {
   "added": "2026-11-13 20:12:31",
   "city": "Кривий Ріг",
-  "deal_pct": 10.2,
+  "deal_pct": 7.1,
   "dealer": false,
   "drive": "Повний",
   "engine": "3.0",
@@ -1091,7 +1091,7 @@
   "generation_id": 201,
   "id": "38123877",
   "last_checked": "2026-12-07",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 141000,
   "missing": 0,
@@ -1099,8 +1099,8 @@
   "modification_id": 43719,
   "pending": false,
   "photo": "https://cdn3.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__641807328m.jpg",
-  "price": 35500,
-  "price_checked": "2026-12-25",
+  "price": 34500,
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-19",
@@ -1125,6 +1125,10 @@
    [
     "2026-12-24",
     35500
+   ],
+   [
+    "2026-12-26",
+    34500
    ]
   ],
   "status": "active",
@@ -1192,7 +1196,7 @@
   "generation_id": 19338,
   "id": "38130663",
   "last_checked": "2026-12-07",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 190000,
   "missing": 0,
@@ -1201,7 +1205,7 @@
   "pending": false,
   "photo": "https://cdn2.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class-coupe__617376887m.jpg",
   "price": 21000,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-19",
@@ -1272,7 +1276,7 @@
   "generation_id": 200,
   "id": "38150200",
   "last_checked": "2026-12-07",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 103000,
   "missing": 0,
@@ -1280,7 +1284,7 @@
   "pending": false,
   "photo": "https://cdn1.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__594765721m.jpg",
   "price": 45000,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-19",
@@ -1298,7 +1302,7 @@
  "38178024": {
   "added": "2026-11-21 11:01:20",
   "city": "Київ",
-  "deal_pct": 6.1,
+  "deal_pct": 6.0,
   "dealer": false,
   "drive": "Повний",
   "engine": "3.5",
@@ -1310,7 +1314,7 @@
   "gearbox": "Автомат",
   "id": "38178024",
   "last_checked": "2026-12-07",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 85000,
   "missing": 0,
@@ -1318,7 +1322,7 @@
   "pending": false,
   "photo": "https://cdn0.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__650254195m.jpg",
   "price": 26200,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-19",
@@ -1336,7 +1340,7 @@
  "38204007": {
   "added": "2026-11-29 08:01:20",
   "city": "Дніпро (Дніпропетровськ)",
-  "deal_pct": 10.3,
+  "deal_pct": 10.2,
   "dealer": false,
   "drive": "Повний",
   "engine": "3.5",
@@ -1349,7 +1353,7 @@
   "generation_id": 200,
   "id": "38204007",
   "last_checked": "2026-12-07",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 146000,
   "missing": 0,
@@ -1357,7 +1361,7 @@
   "pending": false,
   "photo": "https://cdn0.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__596280800m.jpg",
   "price": 28000,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-19",
@@ -1375,11 +1379,11 @@
  "38266830": {
   "added": "2026-11-30 14:01:32",
   "city": "Бориспіль",
-  "deal_pct": 24.9,
+  "deal_pct": 24.8,
   "dealer": false,
   "drive": "Повний",
   "engine": "3.0",
-  "fair_price": 27600,
+  "fair_price": 27700,
   "first_seen": "2026-11-19",
   "first_time": false,
   "fuel": "Бензин, 3 л.",
@@ -1388,7 +1392,7 @@
   "generation_id": 201,
   "id": "38266830",
   "last_checked": "2026-12-07",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 174000,
   "missing": 0,
@@ -1397,7 +1401,7 @@
   "pending": false,
   "photo": "https://cdn0.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__598009505m.jpg",
   "price": 34500,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-19",
@@ -1415,7 +1419,7 @@
  "38281379": {
   "added": "2026-11-22 03:01:21",
   "city": "Івано-Франківськ",
-  "deal_pct": 12.8,
+  "deal_pct": 12.9,
   "dealer": false,
   "drive": "Повний",
   "engine": "3.0",
@@ -1428,7 +1432,7 @@
   "generation_id": 201,
   "id": "38281379",
   "last_checked": "2026-12-07",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 100000,
   "missing": 0,
@@ -1437,7 +1441,7 @@
   "pending": false,
   "photo": "https://cdn1.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__600136426m.jpg",
   "price": 39500,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-19",
@@ -1459,7 +1463,7 @@
  "38306867": {
   "added": "2026-12-08 06:01:31",
   "city": "Львів",
-  "deal_pct": 38.8,
+  "deal_pct": 39.0,
   "dealer": false,
   "drive": "Повний",
   "engine": "3.0",
@@ -1472,7 +1476,7 @@
   "generation_id": 19338,
   "id": "38306867",
   "last_checked": "2026-12-14",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 76000,
   "missing": 0,
@@ -1481,7 +1485,7 @@
   "pending": false,
   "photo": "https://cdn4.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class-coupe__599087814m.jpg",
   "price": 60000,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-20",
@@ -1512,7 +1516,7 @@
   "generation_id": 201,
   "id": "38358004",
   "last_checked": "2026-12-15",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 116000,
   "missing": 0,
@@ -1521,7 +1525,7 @@
   "pending": false,
   "photo": "https://cdn3.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__600451793m.jpg",
   "price": 37500,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-12-15",
@@ -1542,7 +1546,7 @@
   "city": "Чернівці",
   "closed_at": null,
   "days_on_market": 25,
-  "deal_pct": -12.7,
+  "deal_pct": -12.6,
   "dealer": true,
   "drive": "Повний",
   "engine": "3.0",
@@ -1553,8 +1557,8 @@
   "gearbox": "Автомат",
   "generation_id": 200,
   "id": "38366852",
-  "last_checked": "2026-12-25",
-  "last_seen": "2026-12-25",
+  "last_checked": "2026-12-26",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 94000,
   "missing": 0,
@@ -1563,7 +1567,7 @@
   "pending": false,
   "photo": "https://cdn2.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__643617437m.jpg",
   "price": 33000,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-20",
@@ -1636,7 +1640,7 @@
   "generation_id": 200,
   "id": "38424362",
   "last_checked": "2026-12-08",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 140000,
   "missing": 0,
@@ -1645,7 +1649,7 @@
   "pending": false,
   "photo": "https://cdn3.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__663802553m.jpg",
   "price": 24500,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-20",
@@ -1701,11 +1705,11 @@
   "city": "Київ",
   "closed_at": null,
   "days_on_market": 9,
-  "deal_pct": 1.4,
+  "deal_pct": 1.7,
   "dealer": false,
   "drive": "Повний",
   "engine": "5.5",
-  "fair_price": 41400,
+  "fair_price": 41300,
   "first_seen": "2026-11-19",
   "first_time": false,
   "fuel": "Бензин, 5.46 л.",
@@ -1714,7 +1718,7 @@
   "generation_id": 200,
   "id": "38460127",
   "last_checked": "2026-12-13",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 105000,
   "missing": 0,
@@ -1723,7 +1727,7 @@
   "pending": false,
   "photo": "https://cdn4.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__603449169m.jpg",
   "price": 42000,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-20",
@@ -1790,7 +1794,7 @@
  "38509104": {
   "added": "2026-11-28 23:03:56",
   "city": "Одеса",
-  "deal_pct": 10.3,
+  "deal_pct": 10.2,
   "dealer": false,
   "drive": "Повний",
   "engine": "3.5",
@@ -1803,7 +1807,7 @@
   "generation_id": 200,
   "id": "38509104",
   "last_checked": "2026-12-08",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 132000,
   "missing": 0,
@@ -1811,7 +1815,7 @@
   "pending": false,
   "photo": "https://cdn1.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__607345736m.jpg",
   "price": 27000,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-20",
@@ -1829,11 +1833,11 @@
  "38606731": {
   "added": "2026-11-13 22:01:13",
   "city": "Вінниця",
-  "deal_pct": 15.5,
+  "deal_pct": 15.9,
   "dealer": false,
   "drive": "Повний",
   "engine": "5.5",
-  "fair_price": 44100,
+  "fair_price": 43900,
   "first_seen": "2026-11-19",
   "first_time": false,
   "fuel": "Бензин, 5.46 л.",
@@ -1842,7 +1846,7 @@
   "generation_id": 201,
   "id": "38606731",
   "last_checked": "2026-12-08",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 117000,
   "missing": 0,
@@ -1851,7 +1855,7 @@
   "pending": false,
   "photo": "https://cdn2.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__607549982m.jpg",
   "price": 50900,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-20",
@@ -1869,7 +1873,7 @@
  "38629539": {
   "added": "2026-11-20 05:01:25",
   "city": "Миколаїв",
-  "deal_pct": 0.8,
+  "deal_pct": 0.7,
   "dealer": false,
   "drive": "Повний",
   "engine": "3.0",
@@ -1882,7 +1886,7 @@
   "generation_id": 200,
   "id": "38629539",
   "last_checked": "2026-12-08",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 180000,
   "missing": 0,
@@ -1891,7 +1895,7 @@
   "pending": false,
   "photo": "https://cdn0.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__608156760m.jpg",
   "price": 30000,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-20",
@@ -1922,7 +1926,7 @@
   "generation_id": 200,
   "id": "38678875",
   "last_checked": "2026-12-21",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-12-21",
   "mileage": 114000,
   "missing": 0,
@@ -1931,7 +1935,7 @@
   "pending": false,
   "photo": "https://cdn3.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__609528153m.jpg",
   "price": 25000,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-12-21",
@@ -1961,7 +1965,7 @@
   "gearbox": "Автомат",
   "id": "38721492",
   "last_checked": "2026-12-08",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 74000,
   "missing": 0,
@@ -1969,7 +1973,7 @@
   "pending": false,
   "photo": "https://cdn4.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__610665919m.jpg",
   "price": 25000,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-20",
@@ -2004,7 +2008,7 @@
   "generation_id": 19338,
   "id": "38804787",
   "last_checked": "2026-12-14",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 189000,
   "missing": 0,
@@ -2012,7 +2016,7 @@
   "pending": false,
   "photo": "https://cdn4.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class-coupe__649763334m.jpg",
   "price": 27200,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-20",
@@ -2040,7 +2044,7 @@
   "city": "Харків",
   "closed_at": null,
   "days_on_market": 17,
-  "deal_pct": -6.8,
+  "deal_pct": -6.9,
   "dealer": true,
   "drive": "Повний",
   "engine": "3.5",
@@ -2053,7 +2057,7 @@
   "generation_id": 200,
   "id": "38821150",
   "last_checked": "2026-12-07",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 98000,
   "missing": 0,
@@ -2061,7 +2065,7 @@
   "pending": false,
   "photo": "https://cdn1.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__613364586m.jpg",
   "price": 25970,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-19",
@@ -2105,7 +2109,7 @@
   "generation_id": 200,
   "id": "38877151",
   "last_checked": "2026-12-07",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 105000,
   "missing": 0,
@@ -2113,7 +2117,7 @@
   "pending": false,
   "photo": "https://cdn1.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__664421736m.jpg",
   "price": 25000,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-19",
@@ -2148,7 +2152,7 @@
   "generation_id": 200,
   "id": "38964565",
   "last_checked": "2026-12-07",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 139000,
   "missing": 0,
@@ -2157,7 +2161,7 @@
   "pending": false,
   "photo": "https://cdn3.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__636146473m.jpg",
   "price": 34999,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-19",
@@ -2196,7 +2200,7 @@
   "generation_id": 200,
   "id": "39000616",
   "last_checked": "2026-12-08",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 109000,
   "missing": 0,
@@ -2205,7 +2209,7 @@
   "pending": false,
   "photo": "https://cdn4.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__651647374m.jpg",
   "price": 31000,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-20",
@@ -2223,7 +2227,7 @@
  "39024673": {
   "added": "2026-11-09 12:03:40",
   "city": "Київ",
-  "deal_pct": 0.8,
+  "deal_pct": 0.7,
   "dealer": false,
   "drive": "Повний",
   "engine": "3.0",
@@ -2236,7 +2240,7 @@
   "generation_id": 201,
   "id": "39024673",
   "last_checked": "2026-12-08",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 270000,
   "missing": 0,
@@ -2245,7 +2249,7 @@
   "pending": false,
   "photo": "https://cdn4.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__618733969m.jpg",
   "price": 24999,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-20",
@@ -2280,7 +2284,7 @@
   "generation_id": 19338,
   "id": "39053710",
   "last_checked": "2026-12-08",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 200000,
   "missing": 0,
@@ -2289,7 +2293,7 @@
   "pending": false,
   "photo": "https://cdn0.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class-coupe__619530180m.jpg",
   "price": 36000,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-20",
@@ -2307,11 +2311,11 @@
  "39055243": {
   "added": "2026-11-15 10:02:21",
   "city": "Львів",
-  "deal_pct": 19.7,
+  "deal_pct": 20.2,
   "dealer": false,
   "drive": "Повний",
   "engine": "5.5",
-  "fair_price": 54300,
+  "fair_price": 54100,
   "first_seen": "2026-11-19",
   "first_time": false,
   "fuel": "Бензин, 5.5 л.",
@@ -2320,7 +2324,7 @@
   "generation_id": 201,
   "id": "39055243",
   "last_checked": "2026-12-08",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 44000,
   "missing": 0,
@@ -2329,7 +2333,7 @@
   "pending": false,
   "photo": "https://cdn4.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__619575204m.jpg",
   "price": 65000,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-20",
@@ -2347,11 +2351,11 @@
  "39132783": {
   "added": "2026-11-22 04:01:30",
   "city": "Київ",
-  "deal_pct": 7.8,
+  "deal_pct": 7.7,
   "dealer": false,
   "drive": "Не вказано",
   "engine": "3.5",
-  "fair_price": 25200,
+  "fair_price": 25300,
   "first_seen": "2026-11-19",
   "first_time": false,
   "fuel": "Бензин, 3.5 л.",
@@ -2360,7 +2364,7 @@
   "generation_id": 200,
   "id": "39132783",
   "last_checked": "2026-12-09",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 117000,
   "missing": 0,
@@ -2368,7 +2372,7 @@
   "pending": false,
   "photo": "https://cdn0.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__621703175m.jpg",
   "price": 27200,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-20",
@@ -2399,7 +2403,7 @@
   "generation_id": 200,
   "id": "39171900",
   "last_checked": "2026-12-09",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 153000,
   "missing": 0,
@@ -2408,7 +2412,7 @@
   "pending": false,
   "photo": "https://cdn4.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__626313934m.jpg",
   "price": 27800,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-20",
@@ -2473,11 +2477,11 @@
  "39213500": {
   "added": "2026-11-29 02:01:27",
   "city": "Дніпро (Дніпропетровськ)",
-  "deal_pct": 18.2,
+  "deal_pct": 18.3,
   "dealer": false,
   "drive": "Повний",
   "engine": "3.0",
-  "fair_price": 39800,
+  "fair_price": 39700,
   "first_seen": "2026-11-19",
   "first_time": false,
   "fuel": "Бензин, 3 л.",
@@ -2486,7 +2490,7 @@
   "generation_id": 201,
   "id": "39213500",
   "last_checked": "2026-12-09",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 117000,
   "missing": 0,
@@ -2494,7 +2498,7 @@
   "pending": false,
   "photo": "https://cdn4.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class-coupe__623923819m.jpg",
   "price": 47000,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-20",
@@ -2512,7 +2516,7 @@
  "39250817": {
   "added": "2026-11-30 22:01:29",
   "city": "Київ",
-  "deal_pct": 56.2,
+  "deal_pct": 56.0,
   "dealer": false,
   "drive": "Повний",
   "engine": "3.0",
@@ -2525,7 +2529,7 @@
   "generation_id": 201,
   "id": "39250817",
   "last_checked": "2026-12-09",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 260000,
   "missing": 0,
@@ -2533,7 +2537,7 @@
   "pending": false,
   "photo": "https://cdn0.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__624974065m.jpg",
   "price": 42000,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-20",
@@ -2551,7 +2555,7 @@
  "39304225": {
   "added": "2026-11-14 01:01:21",
   "city": "Чернівці",
-  "deal_pct": -3.6,
+  "deal_pct": -3.5,
   "dealer": false,
   "drive": "Повний",
   "engine": "3.5",
@@ -2564,7 +2568,7 @@
   "generation_id": 200,
   "id": "39304225",
   "last_checked": "2026-12-09",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 54000,
   "missing": 0,
@@ -2572,7 +2576,7 @@
   "pending": false,
   "photo": "https://cdn1.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__626475971m.jpg",
   "price": 29500,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-20",
@@ -2635,7 +2639,7 @@
  "39383886": {
   "added": "2026-11-24 20:01:40",
   "city": "Київ",
-  "deal_pct": 29.7,
+  "deal_pct": 29.9,
   "dealer": false,
   "drive": "Повний",
   "engine": "3.0",
@@ -2648,7 +2652,7 @@
   "generation_id": 201,
   "id": "39383886",
   "last_checked": "2026-12-09",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 110000,
   "missing": 0,
@@ -2656,7 +2660,7 @@
   "pending": false,
   "photo": "https://cdn1.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__628657676m.jpg",
   "price": 47500,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-20",
@@ -2687,7 +2691,7 @@
   "generation_id": 201,
   "id": "39441499",
   "last_checked": "2026-12-09",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 104000,
   "missing": 0,
@@ -2695,7 +2699,7 @@
   "pending": false,
   "photo": "https://cdn3.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__630269423m.jpg",
   "price": 40000,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-20",
@@ -2713,11 +2717,11 @@
  "39463652": {
   "added": "2026-11-12 02:01:45",
   "city": "Харків",
-  "deal_pct": 9.0,
+  "deal_pct": 8.9,
   "dealer": false,
   "drive": "Повний",
   "engine": "3.5",
-  "fair_price": 28400,
+  "fair_price": 28500,
   "first_seen": "2026-11-19",
   "first_time": false,
   "fuel": "Бензин, 3.5 л.",
@@ -2725,7 +2729,7 @@
   "gearbox": "Автомат",
   "id": "39463652",
   "last_checked": "2026-12-09",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 88000,
   "missing": 0,
@@ -2733,7 +2737,7 @@
   "pending": false,
   "photo": "https://cdn3.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__630888458m.jpg",
   "price": 31000,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-20",
@@ -2753,11 +2757,11 @@
   "city": "Одеса",
   "closed_at": null,
   "days_on_market": 30,
-  "deal_pct": -15.8,
+  "deal_pct": -15.7,
   "dealer": true,
   "drive": "Повний",
   "engine": "3.0",
-  "fair_price": 38600,
+  "fair_price": 38500,
   "first_seen": "2026-11-19",
   "first_time": false,
   "fuel": "Бензин, 3 л.",
@@ -2766,7 +2770,7 @@
   "generation_id": 200,
   "id": "39488778",
   "last_checked": "2026-12-20",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 84000,
   "missing": 0,
@@ -2775,7 +2779,7 @@
   "pending": false,
   "photo": "https://cdn3.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__631588828m.jpg",
   "price": 32500,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-19",
@@ -2851,7 +2855,7 @@
   "generation_id": 200,
   "id": "39527029",
   "last_checked": "2026-12-20",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-28",
   "mileage": 155000,
   "missing": 0,
@@ -2860,7 +2864,7 @@
   "pending": false,
   "photo": "https://cdn2.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__632652332m.jpg",
   "price": 22500,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-28",
@@ -2880,7 +2884,7 @@
  "39543433": {
   "added": "2026-12-05 17:02:28",
   "city": "Кропивницький (Кіровоград)",
-  "deal_pct": -2.2,
+  "deal_pct": -2.1,
   "dealer": false,
   "drive": "Не вказано",
   "fair_price": 30100,
@@ -2892,7 +2896,7 @@
   "generation_id": 19338,
   "id": "39543433",
   "last_checked": "2026-12-09",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 100000,
   "missing": 0,
@@ -2900,7 +2904,7 @@
   "pending": false,
   "photo": "https://cdn3.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class-coupe__658320033m.jpg",
   "price": 29500,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-20",
@@ -2930,7 +2934,7 @@
  "39546062": {
   "added": "2026-11-11 11:38:16",
   "city": "Львів",
-  "deal_pct": -6.6,
+  "deal_pct": -6.5,
   "dealer": false,
   "details_missing": true,
   "drive": "Повний",
@@ -2944,7 +2948,7 @@
   "generation_id": 201,
   "id": "39546062",
   "last_checked": "2026-12-12",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 84000,
   "missing": 0,
@@ -2952,7 +2956,7 @@
   "pending": false,
   "photo": "https://cdn2.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__655490437m.jpg",
   "price": 35900,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-23",
@@ -3013,11 +3017,11 @@
  "39606050": {
   "added": "2026-11-24 13:54:57",
   "city": "Київ",
-  "deal_pct": -11.9,
+  "deal_pct": -11.8,
   "dealer": false,
   "drive": "Повний",
   "engine": "3.0",
-  "fair_price": 35800,
+  "fair_price": 35700,
   "first_seen": "2026-11-25",
   "first_time": false,
   "fuel": "Бензин, 3 л.",
@@ -3026,7 +3030,7 @@
   "generation_id": 19338,
   "id": "39606050",
   "last_checked": "2026-12-12",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-25",
   "mileage": 97000,
   "missing": 0,
@@ -3034,7 +3038,7 @@
   "pending": false,
   "photo": "https://cdn3.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class-coupe__634935373m.jpg",
   "price": 31500,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-25",
@@ -3056,7 +3060,7 @@
  "39686251": {
   "added": "2026-12-07 21:01:37",
   "city": "Київ",
-  "deal_pct": 25.7,
+  "deal_pct": 25.8,
   "dealer": false,
   "drive": "Повний",
   "engine": "3.0",
@@ -3069,7 +3073,7 @@
   "generation_id": 201,
   "id": "39686251",
   "last_checked": "2026-12-09",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 66000,
   "missing": 0,
@@ -3078,7 +3082,7 @@
   "pending": false,
   "photo": "https://cdn4.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__637244529m.jpg",
   "price": 50300,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-20",
@@ -3177,11 +3181,11 @@
  "39755177": {
   "added": "2026-11-26 04:01:41",
   "city": "Одеса",
-  "deal_pct": 5.6,
+  "deal_pct": 6.0,
   "dealer": false,
   "drive": "Повний",
   "engine": "5.5",
-  "fair_price": 45400,
+  "fair_price": 45300,
   "first_seen": "2026-11-19",
   "first_time": false,
   "fuel": "Бензин, 5.46 л.",
@@ -3190,7 +3194,7 @@
   "generation_id": 201,
   "id": "39755177",
   "last_checked": "2026-12-09",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 102000,
   "missing": 0,
@@ -3199,7 +3203,7 @@
   "pending": false,
   "photo": "https://cdn2.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__639183877m.jpg",
   "price": 48000,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-20",
@@ -3232,7 +3236,7 @@
   "generation_id": 201,
   "id": "39773454",
   "last_checked": "2026-12-07",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 182000,
   "missing": 0,
@@ -3241,7 +3245,7 @@
   "pending": false,
   "photo": "https://cdn2.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__639687682m.jpg",
   "price": 34000,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-20",
@@ -3264,7 +3268,7 @@
  "39774175": {
   "added": "2026-11-18 20:01:22",
   "city": "Київ",
-  "deal_pct": 2.0,
+  "deal_pct": 1.9,
   "dealer": false,
   "drive": "Задній",
   "engine": "3.5",
@@ -3277,7 +3281,7 @@
   "generation_id": 200,
   "id": "39774175",
   "last_checked": "2026-12-07",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 95000,
   "missing": 0,
@@ -3285,7 +3289,7 @@
   "pending": false,
   "photo": "https://cdn4.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__639705639m.jpg",
   "price": 26900,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-19",
@@ -3303,7 +3307,7 @@
  "39775365": {
   "added": "2026-11-26 15:12:39",
   "city": "Львів",
-  "deal_pct": 13.7,
+  "deal_pct": 13.5,
   "dealer": false,
   "drive": "Повний",
   "engine": "3.5",
@@ -3316,7 +3320,7 @@
   "generation_id": 200,
   "id": "39775365",
   "last_checked": "2026-12-13",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-27",
   "mileage": 150000,
   "missing": 0,
@@ -3324,7 +3328,7 @@
   "pending": false,
   "photo": "https://cdn0.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__653551665m.jpg",
   "price": 28500,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-27",
@@ -3352,8 +3356,8 @@
   "fuel_type": "Бензин",
   "gearbox": "Автомат",
   "id": "39784020",
-  "last_checked": "2026-12-25",
-  "last_seen": "2026-12-25",
+  "last_checked": "2026-12-26",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 95000,
   "missing": 0,
@@ -3362,7 +3366,7 @@
   "pending": false,
   "photo": "https://cdn2.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__639982762m.jpg",
   "price": 40000,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-20",
@@ -3421,7 +3425,7 @@
  "39813954": {
   "added": "2026-11-29 17:01:28",
   "city": "Вінниця",
-  "deal_pct": 23.6,
+  "deal_pct": 23.5,
   "dealer": false,
   "drive": "Повний",
   "engine": "3.5",
@@ -3434,7 +3438,7 @@
   "generation_id": 200,
   "id": "39813954",
   "last_checked": "2026-12-09",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 153000,
   "missing": 0,
@@ -3442,7 +3446,7 @@
   "pending": false,
   "photo": "https://cdn4.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__640830919m.jpg",
   "price": 28999,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-20",
@@ -3460,11 +3464,11 @@
  "39817233": {
   "added": "2026-11-27 23:01:29",
   "city": "Дніпро (Дніпропетровськ)",
-  "deal_pct": 9.9,
+  "deal_pct": 10.3,
   "dealer": false,
   "drive": "Повний",
   "engine": "5.5",
-  "fair_price": 48700,
+  "fair_price": 48500,
   "first_seen": "2026-11-19",
   "first_time": false,
   "fuel": "Бензин, 5.46 л.",
@@ -3473,7 +3477,7 @@
   "generation_id": 200,
   "id": "39817233",
   "last_checked": "2026-12-09",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 68000,
   "missing": 0,
@@ -3482,7 +3486,7 @@
   "pending": false,
   "photo": "https://cdn0.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__640917140m.jpg",
   "price": 53500,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-20",
@@ -3554,7 +3558,7 @@
   "generation_id": 200,
   "id": "39846729",
   "last_checked": "2026-12-09",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 123000,
   "missing": 0,
@@ -3562,7 +3566,7 @@
   "pending": false,
   "photo": "https://cdn4.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__641764644m.jpg",
   "price": 27800,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-20",
@@ -3666,11 +3670,11 @@
   "city": "Коломия",
   "closed_at": null,
   "days_on_market": 21,
-  "deal_pct": 1.0,
+  "deal_pct": 0.9,
   "dealer": true,
   "drive": "Задній",
   "engine": "3.5",
-  "fair_price": 24100,
+  "fair_price": 24200,
   "first_seen": "2026-11-19",
   "first_time": false,
   "fuel": "Бензин, 3.5 л.",
@@ -3679,7 +3683,7 @@
   "generation_id": 200,
   "id": "39896792",
   "last_checked": "2026-12-11",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 96000,
   "missing": 0,
@@ -3688,7 +3692,7 @@
   "pending": false,
   "photo": "https://cdn2.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__643148702m.jpg",
   "price": 24399,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-19",
@@ -3720,7 +3724,7 @@
   "generation_id": 201,
   "id": "39897408",
   "last_checked": "2026-12-09",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 159000,
   "missing": 0,
@@ -3728,7 +3732,7 @@
   "pending": false,
   "photo": "https://cdn1.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__643165541m.jpg",
   "price": 37800,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-20",
@@ -3787,7 +3791,7 @@
  "39940141": {
   "added": "2026-11-12 10:06:04",
   "city": "Чернігів",
-  "deal_pct": 8.2,
+  "deal_pct": 8.1,
   "dealer": false,
   "drive": "Повний",
   "engine": "3.0",
@@ -3800,7 +3804,7 @@
   "generation_id": 201,
   "id": "39940141",
   "last_checked": "2026-12-10",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 189000,
   "missing": 0,
@@ -3809,7 +3813,7 @@
   "pending": false,
   "photo": "https://cdn0.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__665493115m.jpg",
   "price": 29000,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-20",
@@ -3848,7 +3852,7 @@
   "generation_id": 201,
   "id": "39959288",
   "last_checked": "2026-12-10",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 160000,
   "missing": 0,
@@ -3856,7 +3860,7 @@
   "pending": false,
   "photo": "https://cdn2.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__644869227m.jpg",
   "price": 54900,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-20",
@@ -3874,7 +3878,7 @@
  "39990257": {
   "added": "2026-12-05 04:01:35",
   "city": "Чернігів",
-  "deal_pct": 21.8,
+  "deal_pct": 21.9,
   "dealer": false,
   "drive": "Повний",
   "engine": "3.0",
@@ -3887,7 +3891,7 @@
   "generation_id": 201,
   "id": "39990257",
   "last_checked": "2026-12-10",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 96000,
   "missing": 0,
@@ -3896,7 +3900,7 @@
   "pending": false,
   "photo": "https://cdn1.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__645716376m.jpg",
   "price": 43000,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-20",
@@ -3914,7 +3918,7 @@
  "39993371": {
   "added": "2026-12-05 23:01:40",
   "city": "Чернівці",
-  "deal_pct": -8.3,
+  "deal_pct": -8.4,
   "dealer": false,
   "drive": "Задній",
   "engine": "3.5",
@@ -3927,7 +3931,7 @@
   "generation_id": 200,
   "id": "39993371",
   "last_checked": "2026-12-10",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 44000,
   "missing": 0,
@@ -3935,7 +3939,7 @@
   "pending": false,
   "photo": "https://cdn3.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__645794453m.jpg",
   "price": 28500,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-20",
@@ -3966,7 +3970,7 @@
   "generation_id": 201,
   "id": "40009633",
   "last_checked": "2026-12-10",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 159000,
   "missing": 0,
@@ -3975,7 +3979,7 @@
   "pending": false,
   "photo": "https://cdn3.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__646250243m.jpg",
   "price": 35000,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-20",
@@ -4077,7 +4081,7 @@
   "city": "Одеса",
   "closed_at": null,
   "days_on_market": 3,
-  "deal_pct": 7.5,
+  "deal_pct": 7.6,
   "dealer": true,
   "drive": "Повний",
   "engine": "3.0",
@@ -4090,7 +4094,7 @@
   "generation_id": 19338,
   "id": "40065880",
   "last_checked": "2026-12-12",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 120000,
   "missing": 0,
@@ -4099,7 +4103,7 @@
   "pending": false,
   "photo": "https://cdn0.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class-coupe__647777020m.jpg",
   "price": 42500,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-20",
@@ -4120,7 +4124,7 @@
   "city": "Чернівці",
   "closed_at": null,
   "days_on_market": 20,
-  "deal_pct": -15.2,
+  "deal_pct": -15.1,
   "dealer": true,
   "drive": "Повний",
   "engine": "3.0",
@@ -4131,8 +4135,8 @@
   "gearbox": "Автомат",
   "generation_id": 200,
   "id": "40066662",
-  "last_checked": "2026-12-25",
-  "last_seen": "2026-12-25",
+  "last_checked": "2026-12-26",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 56000,
   "missing": 0,
@@ -4141,7 +4145,7 @@
   "pending": false,
   "photo": "https://cdn1.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__647791146m.jpg",
   "price": 34500,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-20",
@@ -4164,7 +4168,7 @@
   "dealer": false,
   "drive": "Задній",
   "engine": "3.5",
-  "fair_price": 28800,
+  "fair_price": 28900,
   "first_seen": "2026-11-19",
   "first_time": false,
   "fuel": "Бензин, 3.5 л.",
@@ -4173,7 +4177,7 @@
   "generation_id": 200,
   "id": "40072157",
   "last_checked": "2026-12-10",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 81000,
   "missing": 0,
@@ -4181,7 +4185,7 @@
   "pending": false,
   "photo": "https://cdn2.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__663456232m.jpg",
   "price": 22500,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-20",
@@ -4209,11 +4213,11 @@
   "city": "Кривий Ріг",
   "closed_at": null,
   "days_on_market": 24,
-  "deal_pct": -21.1,
+  "deal_pct": -21.2,
   "dealer": true,
   "drive": "Повний",
   "engine": "3.5",
-  "fair_price": 23400,
+  "fair_price": 23500,
   "first_seen": "2026-11-19",
   "first_time": false,
   "fuel": "Бензин, 3.5 л.",
@@ -4222,7 +4226,7 @@
   "generation_id": 200,
   "id": "40090699",
   "last_checked": "2026-12-14",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 183000,
   "missing": 0,
@@ -4231,7 +4235,7 @@
   "pending": false,
   "photo": "https://cdn2.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__648448857m.jpg",
   "price": 18500,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-20",
@@ -4254,7 +4258,7 @@
   "dealer": false,
   "drive": "Повний",
   "engine": "3.0",
-  "fair_price": 37000,
+  "fair_price": 36900,
   "first_seen": "2026-11-19",
   "first_time": true,
   "fuel": "Бензин, 3 л.",
@@ -4263,7 +4267,7 @@
   "generation_id": 200,
   "id": "40113735",
   "last_checked": "2026-12-10",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 105000,
   "missing": 0,
@@ -4272,7 +4276,7 @@
   "pending": false,
   "photo": "https://cdn3.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__649079928m.jpg",
   "price": 32900,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-20",
@@ -4348,7 +4352,7 @@
   "generation_id": 200,
   "id": "40123376",
   "last_checked": "2026-12-10",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 99000,
   "missing": 0,
@@ -4356,7 +4360,7 @@
   "pending": false,
   "photo": "https://cdn4.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__649419864m.jpg",
   "price": 30000,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-20",
@@ -4376,11 +4380,11 @@
   "city": "Київ",
   "closed_at": null,
   "days_on_market": 18,
-  "deal_pct": -28.0,
+  "deal_pct": -27.9,
   "dealer": true,
   "drive": "Повний",
   "engine": "3.0",
-  "fair_price": 37400,
+  "fair_price": 37300,
   "first_seen": "2026-11-19",
   "first_time": false,
   "fuel": "Бензин, 3 л.",
@@ -4389,7 +4393,7 @@
   "generation_id": 200,
   "id": "40134357",
   "last_checked": "2026-12-08",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 100000,
   "missing": 0,
@@ -4398,7 +4402,7 @@
   "pending": false,
   "photo": "https://cdn1.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__649626091m.jpg",
   "price": 26900,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-20",
@@ -4567,7 +4571,7 @@
   "generation_id": 19338,
   "id": "40161525",
   "last_checked": "2026-12-07",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 159000,
   "missing": 0,
@@ -4575,7 +4579,7 @@
   "pending": false,
   "photo": "https://cdn4.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class-coupe__650352674m.jpg",
   "price": 29000,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-19",
@@ -4597,7 +4601,7 @@
  "40212476": {
   "added": "2026-12-18 15:47:05",
   "city": "Одеса",
-  "deal_pct": -12.6,
+  "deal_pct": -12.7,
   "dealer": false,
   "drive": "Повний",
   "engine": "3.0",
@@ -4610,7 +4614,7 @@
   "generation_id": 200,
   "id": "40212476",
   "last_checked": "2026-12-19",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-12-19",
   "mileage": 180000,
   "missing": 0,
@@ -4619,7 +4623,7 @@
   "pending": false,
   "photo": "https://cdn4.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__652643949m.jpg",
   "price": 26000,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-12-19",
@@ -4637,7 +4641,7 @@
  "40213908": {
   "added": "2026-11-20 18:36:07",
   "city": "Чернівці",
-  "deal_pct": 9.5,
+  "deal_pct": 9.4,
   "dealer": false,
   "drive": "Повний",
   "engine": "3.5",
@@ -4650,7 +4654,7 @@
   "generation_id": 200,
   "id": "40213908",
   "last_checked": "2026-12-10",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 108000,
   "missing": 0,
@@ -4659,7 +4663,7 @@
   "pending": false,
   "photo": "https://cdn1.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__661212791m.jpg",
   "price": 29900,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-20",
@@ -4757,11 +4761,11 @@
  "40232085": {
   "added": "2026-11-13 16:34:03",
   "city": "Харків",
-  "deal_pct": -16.8,
+  "deal_pct": -13.1,
   "dealer": false,
   "drive": "Не вказано",
   "engine": "3.5",
-  "fair_price": 20400,
+  "fair_price": 20500,
   "first_seen": "2026-11-19",
   "first_time": false,
   "fuel": "Бензин, 3.5 л.",
@@ -4770,15 +4774,15 @@
   "generation_id": 200,
   "id": "40232085",
   "last_checked": "2026-12-07",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 221000,
   "missing": 0,
   "model_id": "45217",
   "pending": false,
   "photo": "https://cdn3.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__657666378m.jpg",
-  "price": 16999,
-  "price_checked": "2026-12-25",
+  "price": 17800,
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-19",
@@ -4839,6 +4843,10 @@
    [
     "2026-12-24",
     16999
+   ],
+   [
+    "2026-12-26",
+    17800
    ]
   ],
   "status": "active",
@@ -4854,7 +4862,7 @@
   "city": "Київ",
   "closed_at": null,
   "days_on_market": 17,
-  "deal_pct": -3.3,
+  "deal_pct": -3.2,
   "dealer": true,
   "drive": "Повний",
   "engine": "3.0",
@@ -4867,7 +4875,7 @@
   "generation_id": 19338,
   "id": "40262226",
   "last_checked": "2026-12-14",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 121000,
   "missing": 0,
@@ -4876,7 +4884,7 @@
   "pending": false,
   "photo": "https://cdn3.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class-coupe__653076483m.jpg",
   "price": 35900,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-19",
@@ -4901,11 +4909,11 @@
   "city": "Львів",
   "closed_at": null,
   "days_on_market": 20,
-  "deal_pct": 9.9,
+  "deal_pct": 10.1,
   "dealer": true,
   "drive": "Повний",
   "engine": "3.0",
-  "fair_price": 41900,
+  "fair_price": 41800,
   "first_seen": "2026-11-19",
   "first_time": false,
   "fuel": "Бензин, 3 л.",
@@ -4914,7 +4922,7 @@
   "generation_id": 19338,
   "id": "40279005",
   "last_checked": "2026-12-14",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 94000,
   "missing": 0,
@@ -4923,7 +4931,7 @@
   "pending": false,
   "photo": "https://cdn4.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class-coupe__653521404m.jpg",
   "price": 45999,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-20",
@@ -4942,7 +4950,7 @@
  "40287983": {
   "added": "2026-11-26 16:01:49",
   "city": "Дніпро (Дніпропетровськ)",
-  "deal_pct": 3.5,
+  "deal_pct": 3.3,
   "dealer": false,
   "drive": "Повний",
   "engine": "3.5",
@@ -4955,7 +4963,7 @@
   "generation_id": 200,
   "id": "40287983",
   "last_checked": "2026-12-10",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 169000,
   "missing": 0,
@@ -4963,7 +4971,7 @@
   "pending": false,
   "photo": "https://cdn3.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__653771938m.jpg",
   "price": 23500,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-20",
@@ -4998,7 +5006,7 @@
   "generation_id": 200,
   "id": "40326022",
   "last_checked": "2026-12-07",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 29000,
   "missing": 0,
@@ -5006,7 +5014,7 @@
   "pending": false,
   "photo": "https://cdn4.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__654835054m.jpg",
   "price": 21500,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-19",
@@ -5080,7 +5088,7 @@
   "generation_id": 200,
   "id": "40352790",
   "last_checked": "2026-12-10",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 99000,
   "missing": 0,
@@ -5089,7 +5097,7 @@
   "pending": false,
   "photo": "https://cdn2.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__655558987m.jpg",
   "price": 32900,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-20",
@@ -5111,11 +5119,11 @@
  "40352820": {
   "added": "2026-11-26 11:58:25",
   "city": "Харків",
-  "deal_pct": 0.1,
+  "deal_pct": 0.5,
   "dealer": true,
   "drive": "Повний",
   "engine": "5.5",
-  "fair_price": 51900,
+  "fair_price": 51700,
   "first_seen": "2026-11-19",
   "first_time": false,
   "fuel": "Бензин, 5.5 л.",
@@ -5124,7 +5132,7 @@
   "generation_id": 200,
   "id": "40352820",
   "last_checked": "2026-12-10",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 66000,
   "missing": 0,
@@ -5133,7 +5141,7 @@
   "pending": false,
   "photo": "https://cdn4.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__655568094m.jpg",
   "price": 52000,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-20",
@@ -5204,7 +5212,7 @@
   "generation_id": 200,
   "id": "40360131",
   "last_checked": "2026-12-19",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-12-19",
   "mileage": 137000,
   "missing": 0,
@@ -5213,7 +5221,7 @@
   "pending": false,
   "photo": "https://cdn2.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__655771887m.jpg",
   "price": 28500,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-12-19",
@@ -5411,7 +5419,7 @@
   "dealer": false,
   "drive": "Повний",
   "engine": "3.0",
-  "fair_price": 36500,
+  "fair_price": 36400,
   "first_seen": "2026-11-19",
   "first_time": false,
   "fuel": "Бензин, 3 л.",
@@ -5420,7 +5428,7 @@
   "generation_id": 19338,
   "id": "40406509",
   "last_checked": "2026-12-13",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 160000,
   "missing": 0,
@@ -5429,7 +5437,7 @@
   "pending": false,
   "photo": "https://cdn1.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class-coupe__657026231m.jpg",
   "price": 29999,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-20",
@@ -5532,7 +5540,7 @@
  "40417144": {
   "added": "2026-11-17 11:41:44",
   "city": "Івано-Франківськ",
-  "deal_pct": 32.6,
+  "deal_pct": 32.5,
   "dealer": true,
   "drive": "Повний",
   "engine": "3.0",
@@ -5545,7 +5553,7 @@
   "generation_id": 201,
   "id": "40417144",
   "last_checked": "2026-12-10",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 200000,
   "missing": 0,
@@ -5554,7 +5562,7 @@
   "pending": false,
   "photo": "https://cdn3.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__657314798m.jpg",
   "price": 37900,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-20",
@@ -5587,7 +5595,7 @@
   "generation_id": 200,
   "id": "40418733",
   "last_checked": "2026-12-12",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 173000,
   "missing": 0,
@@ -5595,7 +5603,7 @@
   "pending": false,
   "photo": "https://cdn1.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__657357931m.jpg",
   "price": 21500,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-20",
@@ -5664,11 +5672,11 @@
   "city": "Луцьк",
   "closed_at": null,
   "days_on_market": 1,
-  "deal_pct": -14.5,
+  "deal_pct": -16.8,
   "dealer": false,
   "drive": "Повний",
   "engine": "5.5",
-  "fair_price": 53800,
+  "fair_price": 53500,
   "first_seen": "2026-11-19",
   "first_time": false,
   "fuel": "Бензин, 5.46 л.",
@@ -5677,7 +5685,7 @@
   "generation_id": 19338,
   "id": "40427456",
   "last_checked": "2026-12-13",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 101000,
   "missing": 0,
@@ -5685,8 +5693,8 @@
   "modification_id": 249358,
   "pending": false,
   "photo": "https://cdn0.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class-coupe__659051520m.jpg",
-  "price": 46000,
-  "price_checked": "2026-12-25",
+  "price": 44500,
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-20",
@@ -5695,6 +5703,10 @@
    [
     "2026-12-18",
     46000
+   ],
+   [
+    "2026-12-26",
+    44500
    ]
   ],
   "reason": null,
@@ -5710,7 +5722,7 @@
  "40444721": {
   "added": "2026-11-29 16:09:20",
   "city": "Миколаїв",
-  "deal_pct": 1.7,
+  "deal_pct": 1.6,
   "dealer": true,
   "drive": "Задній",
   "engine": "3.5",
@@ -5723,7 +5735,7 @@
   "generation_id": 200,
   "id": "40444721",
   "last_checked": "2026-12-13",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-30",
   "mileage": 182000,
   "missing": 0,
@@ -5731,7 +5743,7 @@
   "pending": false,
   "photo": "https://cdn4.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__658047179m.jpg",
   "price": 22499,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-30",
@@ -5766,7 +5778,7 @@
   "generation_id": 200,
   "id": "40463324",
   "last_checked": "2026-12-10",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 99000,
   "missing": 0,
@@ -5775,7 +5787,7 @@
   "pending": false,
   "photo": "https://cdn2.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__658543197m.jpg",
   "price": 31500,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-20",
@@ -5838,11 +5850,11 @@
  "40474333": {
   "added": "2026-11-24 10:28:25",
   "city": "Одеса",
-  "deal_pct": 7.4,
+  "deal_pct": 7.6,
   "dealer": true,
   "drive": "Повний",
   "engine": "3.0",
-  "fair_price": 47900,
+  "fair_price": 47800,
   "first_seen": "2026-11-19",
   "first_time": false,
   "fuel": "Бензин, 3 л.",
@@ -5851,7 +5863,7 @@
   "generation_id": 201,
   "id": "40474333",
   "last_checked": "2026-12-10",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 25000,
   "missing": 0,
@@ -5860,7 +5872,7 @@
   "pending": false,
   "photo": "https://cdn3.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class-coupe__658846138m.jpg",
   "price": 51500,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-20",
@@ -5878,7 +5890,7 @@
  "40478579": {
   "added": "2026-11-12 17:02:47",
   "city": "Львів",
-  "deal_pct": -1.3,
+  "deal_pct": -1.2,
   "dealer": true,
   "drive": "Повний",
   "engine": "3.0",
@@ -5891,7 +5903,7 @@
   "generation_id": 200,
   "id": "40478579",
   "last_checked": "2026-12-10",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 85000,
   "missing": 0,
@@ -5900,7 +5912,7 @@
   "pending": false,
   "photo": "https://cdn0.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__658962970m.jpg",
   "price": 38000,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-20",
@@ -5918,7 +5930,7 @@
  "40492124": {
   "added": "2026-11-27 17:02:06",
   "city": "Горішні Плавні (Комсомольськ)",
-  "deal_pct": 10.7,
+  "deal_pct": 10.8,
   "dealer": false,
   "drive": "Повний",
   "engine": "3.0",
@@ -5931,7 +5943,7 @@
   "generation_id": 19338,
   "id": "40492124",
   "last_checked": "2026-12-11",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 114000,
   "missing": 0,
@@ -5940,7 +5952,7 @@
   "pending": false,
   "photo": "https://cdn3.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class-coupe__659368513m.jpg",
   "price": 44300,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-21",
@@ -5962,7 +5974,7 @@
  "40507064": {
   "added": "2026-11-30 21:02:01",
   "city": "Київ",
-  "deal_pct": -3.9,
+  "deal_pct": -4.0,
   "dealer": false,
   "drive": "Повний",
   "engine": "3.5",
@@ -5975,7 +5987,7 @@
   "generation_id": 200,
   "id": "40507064",
   "last_checked": "2026-12-11",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 122000,
   "missing": 0,
@@ -5983,7 +5995,7 @@
   "pending": false,
   "photo": "https://cdn1.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__659785996m.jpg",
   "price": 24000,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-21",
@@ -6001,7 +6013,7 @@
  "40508818": {
   "added": "2026-12-02 18:00:48",
   "city": "Одеса",
-  "deal_pct": -3.7,
+  "deal_pct": -3.6,
   "dealer": false,
   "drive": "Повний",
   "engine": "3.0",
@@ -6014,7 +6026,7 @@
   "generation_id": 200,
   "id": "40508818",
   "last_checked": "2026-12-11",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 128000,
   "missing": 0,
@@ -6023,7 +6035,7 @@
   "pending": false,
   "photo": "https://cdn2.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__659835342m.jpg",
   "price": 34000,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-21",
@@ -6045,11 +6057,11 @@
  "40514074": {
   "added": "2026-12-05 21:01:41",
   "city": "Харків",
-  "deal_pct": -8.3,
+  "deal_pct": -8.4,
   "dealer": false,
   "drive": "Повний",
   "engine": "3.0",
-  "fair_price": 28300,
+  "fair_price": 28400,
   "first_seen": "2026-11-19",
   "first_time": false,
   "fuel": "Бензин, 3 л.",
@@ -6058,7 +6070,7 @@
   "generation_id": 200,
   "id": "40514074",
   "last_checked": "2026-12-11",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 204000,
   "missing": 0,
@@ -6066,7 +6078,7 @@
   "pending": false,
   "photo": "https://cdn3.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__659985723m.jpg",
   "price": 26000,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-21",
@@ -6086,7 +6098,7 @@
   "city": "Полтава",
   "closed_at": null,
   "days_on_market": 24,
-  "deal_pct": 25.7,
+  "deal_pct": 25.8,
   "dealer": false,
   "drive": "Повний",
   "engine": "3.0",
@@ -6099,7 +6111,7 @@
   "generation_id": 19338,
   "id": "40524155",
   "last_checked": "2026-12-14",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 284000,
   "missing": 0,
@@ -6107,7 +6119,7 @@
   "pending": false,
   "photo": "https://cdn0.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class-coupe__660254265m.jpg",
   "price": 35800,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-19",
@@ -6151,7 +6163,7 @@
   "generation_id": 200,
   "id": "40527160",
   "last_checked": "2026-12-11",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 66000,
   "missing": 0,
@@ -6159,7 +6171,7 @@
   "pending": false,
   "photo": "https://cdn1.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__660336156m.jpg",
   "price": 31500,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-21",
@@ -6183,11 +6195,11 @@
   "city": "Одеса",
   "closed_at": null,
   "days_on_market": 16,
-  "deal_pct": 13.6,
+  "deal_pct": 13.8,
   "dealer": true,
   "drive": "Повний",
   "engine": "3.0",
-  "fair_price": 38300,
+  "fair_price": 38200,
   "first_seen": "2026-11-19",
   "first_time": false,
   "fuel": "Бензин, 3 л.",
@@ -6196,7 +6208,7 @@
   "generation_id": 19338,
   "id": "40528221",
   "last_checked": "2026-12-14",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 106000,
   "missing": 0,
@@ -6205,7 +6217,7 @@
   "pending": false,
   "photo": "https://cdn1.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class-coupe__660360131m.jpg",
   "price": 43500,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-21",
@@ -6237,7 +6249,7 @@
   "generation_id": 200,
   "id": "40528393",
   "last_checked": "2026-12-11",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 82000,
   "missing": 0,
@@ -6246,7 +6258,7 @@
   "pending": false,
   "photo": "https://cdn2.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__660371217m.jpg",
   "price": 30999,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-21",
@@ -6314,11 +6326,11 @@
  "40537846": {
   "added": "2026-12-09 21:58:28",
   "city": "Київ",
-  "deal_pct": -24.5,
+  "deal_pct": -24.4,
   "dealer": true,
   "drive": "Повний",
   "engine": "3.0",
-  "fair_price": 33800,
+  "fair_price": 33700,
   "first_seen": "2026-11-19",
   "first_time": false,
   "fuel": "Бензин, 3 л.",
@@ -6327,7 +6339,7 @@
   "generation_id": 200,
   "id": "40537846",
   "last_checked": "2026-12-11",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 150000,
   "missing": 0,
@@ -6336,7 +6348,7 @@
   "pending": false,
   "photo": "https://cdn4.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__660632689m.jpg",
   "price": 25500,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-21",
@@ -6409,7 +6421,7 @@
   "city": "Біла Церква",
   "closed_at": null,
   "days_on_market": 21,
-  "deal_pct": 6.7,
+  "deal_pct": 6.9,
   "dealer": false,
   "drive": "Повний",
   "engine": "3.0",
@@ -6422,7 +6434,7 @@
   "generation_id": 19338,
   "id": "40547364",
   "last_checked": "2026-12-11",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 72000,
   "missing": 0,
@@ -6431,7 +6443,7 @@
   "pending": false,
   "photo": "https://cdn2.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class-coupe__660897162m.jpg",
   "price": 43777,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-21",
@@ -6450,7 +6462,7 @@
  "40547817": {
   "added": "2026-11-16 09:51:07",
   "city": "Одеса",
-  "deal_pct": -1.6,
+  "deal_pct": -1.5,
   "dealer": false,
   "drive": "Повний",
   "engine": "3.0",
@@ -6463,7 +6475,7 @@
   "generation_id": 19338,
   "id": "40547817",
   "last_checked": "2026-12-11",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 135000,
   "missing": 0,
@@ -6472,7 +6484,7 @@
   "pending": false,
   "photo": "https://cdn4.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class-coupe__660908429m.jpg",
   "price": 35500,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-21",
@@ -6490,11 +6502,11 @@
  "40550883": {
   "added": "2026-11-11 20:10:29",
   "city": "Київ",
-  "deal_pct": -14.0,
+  "deal_pct": -13.9,
   "dealer": false,
   "drive": "Повний",
   "engine": "3.0",
-  "fair_price": 41600,
+  "fair_price": 41500,
   "first_seen": "2026-11-19",
   "first_time": false,
   "fuel": "Бензин, 3 л.",
@@ -6503,7 +6515,7 @@
   "generation_id": 19338,
   "id": "40550883",
   "last_checked": "2026-12-11",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 95000,
   "missing": 0,
@@ -6511,7 +6523,7 @@
   "pending": false,
   "photo": "https://cdn2.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class-coupe__660987052m.jpg",
   "price": 35777,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-21",
@@ -6570,7 +6582,7 @@
   "city": "Львів",
   "closed_at": null,
   "days_on_market": 23,
-  "deal_pct": -41.2,
+  "deal_pct": -41.1,
   "dealer": false,
   "drive": "Не вказано",
   "fair_price": 27000,
@@ -6580,8 +6592,8 @@
   "gearbox": "Автомат",
   "generation_id": 200,
   "id": "40552280",
-  "last_checked": "2026-12-25",
-  "last_seen": "2026-12-25",
+  "last_checked": "2026-12-26",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 136000,
   "missing": 0,
@@ -6589,7 +6601,7 @@
   "pending": false,
   "photo": "https://cdn2.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__661023292m.jpg",
   "price": 15900,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-21",
@@ -6622,7 +6634,7 @@
   "city": "Київ",
   "closed_at": null,
   "days_on_market": 23,
-  "deal_pct": 15.2,
+  "deal_pct": 15.3,
   "dealer": false,
   "drive": "Повний",
   "engine": "3.0",
@@ -6634,7 +6646,7 @@
   "gearbox": "Автомат",
   "id": "40557957",
   "last_checked": "2026-12-13",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 86000,
   "missing": 0,
@@ -6642,7 +6654,7 @@
   "pending": false,
   "photo": "https://cdn2.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__661162812m.jpg",
   "price": 41500,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-21",
@@ -6673,7 +6685,7 @@
   "dealer": true,
   "drive": "Повний",
   "engine": "3.5",
-  "fair_price": 26400,
+  "fair_price": 26500,
   "first_seen": "2026-11-19",
   "first_time": false,
   "fuel": "Бензин, 3.5 л.",
@@ -6682,7 +6694,7 @@
   "generation_id": 200,
   "id": "40563367",
   "last_checked": "2026-12-11",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 94000,
   "missing": 0,
@@ -6690,7 +6702,7 @@
   "pending": false,
   "photo": "https://cdn0.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__661308270m.jpg",
   "price": 27000,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-21",
@@ -6708,11 +6720,11 @@
  "40575680": {
   "added": "2026-11-26 10:10:15",
   "city": "Одеса",
-  "deal_pct": -7.1,
+  "deal_pct": -6.8,
   "dealer": false,
   "drive": "Повний",
   "engine": "5.5",
-  "fair_price": 41300,
+  "fair_price": 41200,
   "first_seen": "2026-11-27",
   "first_time": false,
   "fuel": "Бензин, 5.46 л.",
@@ -6721,7 +6733,7 @@
   "generation_id": 200,
   "id": "40575680",
   "last_checked": "2026-12-13",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-27",
   "mileage": 106000,
   "missing": 0,
@@ -6730,7 +6742,7 @@
   "pending": false,
   "photo": "https://cdn0.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__661644460m.jpg",
   "price": 38400,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-27",
@@ -6750,11 +6762,11 @@
   "city": "Полтава",
   "closed_at": null,
   "days_on_market": 29,
-  "deal_pct": -6.1,
+  "deal_pct": -5.9,
   "dealer": false,
   "drive": "Повний",
   "engine": "3.0",
-  "fair_price": 46300,
+  "fair_price": 46200,
   "first_seen": "2026-11-21",
   "first_time": false,
   "fuel": "Бензин, 3 л.",
@@ -6763,7 +6775,7 @@
   "generation_id": 19338,
   "id": "40583589",
   "last_checked": "2026-12-21",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-21",
   "mileage": 44000,
   "missing": 0,
@@ -6772,7 +6784,7 @@
   "pending": false,
   "photo": "https://cdn0.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class-coupe__661844790m.jpg",
   "price": 43500,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-21",
@@ -6884,11 +6896,11 @@
  "40587084": {
   "added": "2026-11-25 09:59:36",
   "city": "Бровари",
-  "deal_pct": -15.6,
+  "deal_pct": -15.5,
   "dealer": false,
   "drive": "Повний",
   "engine": "3.0",
-  "fair_price": 33800,
+  "fair_price": 33700,
   "first_seen": "2026-11-26",
   "first_time": false,
   "fuel": "Бензин, 3 л.",
@@ -6897,7 +6909,7 @@
   "generation_id": 200,
   "id": "40587084",
   "last_checked": "2026-12-13",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-26",
   "mileage": 150000,
   "missing": 0,
@@ -6906,7 +6918,7 @@
   "pending": false,
   "photo": "https://cdn2.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__661934757m.jpg",
   "price": 28500,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-26",
@@ -7147,7 +7159,7 @@
  "40617023": {
   "added": "2026-12-04 12:32:10",
   "city": "Київ",
-  "deal_pct": 9.5,
+  "deal_pct": 9.6,
   "dealer": false,
   "drive": "Повний",
   "engine": "3.0",
@@ -7160,7 +7172,7 @@
   "generation_id": 19338,
   "id": "40617023",
   "last_checked": "2026-12-11",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 125000,
   "missing": 0,
@@ -7169,7 +7181,7 @@
   "pending": false,
   "photo": "https://cdn2.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class-coupe__662751372m.jpg",
   "price": 37000,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-21",
@@ -7270,7 +7282,7 @@
   "city": "Одеса",
   "closed_at": null,
   "days_on_market": 8,
-  "deal_pct": -15.9,
+  "deal_pct": -15.8,
   "dealer": false,
   "drive": "Повний",
   "engine": "3.5",
@@ -7283,7 +7295,7 @@
   "generation_id": 200,
   "id": "40618149",
   "last_checked": "2026-12-18",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 49000,
   "missing": 0,
@@ -7291,7 +7303,7 @@
   "pending": false,
   "photo": "https://cdn3.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__662783493m.jpg",
   "price": 26000,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-21",
@@ -7410,11 +7422,11 @@
  "40630403": {
   "added": "2026-12-02 12:51:18",
   "city": "Харків",
-  "deal_pct": -12.7,
+  "deal_pct": -12.8,
   "dealer": true,
   "drive": "Задній",
   "engine": "3.5",
-  "fair_price": 20000,
+  "fair_price": 20100,
   "first_seen": "2026-11-19",
   "first_time": false,
   "fuel": "Бензин, 3.5 л.",
@@ -7423,7 +7435,7 @@
   "generation_id": 200,
   "id": "40630403",
   "last_checked": "2026-12-11",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 188000,
   "missing": 0,
@@ -7431,7 +7443,7 @@
   "pending": false,
   "photo": "https://cdn4.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__663123064m.jpg",
   "price": 17499,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-21",
@@ -7581,7 +7593,7 @@
   "generation_id": 201,
   "id": "40648751",
   "last_checked": "2026-12-12",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 127000,
   "missing": 0,
@@ -7590,7 +7602,7 @@
   "pending": false,
   "photo": "https://cdn3.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__663625838m.jpg",
   "price": 38000,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-21",
@@ -7664,7 +7676,7 @@
   "gearbox": "Автомат",
   "id": "40655644",
   "last_checked": "2026-12-13",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 108000,
   "missing": 0,
@@ -7672,7 +7684,7 @@
   "pending": false,
   "photo": "https://cdn4.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__663819149m.jpg",
   "price": 39500,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-21",
@@ -7737,11 +7749,11 @@
  "40662043": {
   "added": "2026-11-30 12:44:09",
   "city": "Київ",
-  "deal_pct": -17.0,
+  "deal_pct": -17.1,
   "dealer": false,
   "drive": "Повний",
   "engine": "3.0",
-  "fair_price": 33700,
+  "fair_price": 33800,
   "first_seen": "2026-11-19",
   "first_time": false,
   "fuel": "Бензин, 3 л.",
@@ -7750,7 +7762,7 @@
   "generation_id": 200,
   "id": "40662043",
   "last_checked": "2026-12-12",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 148000,
   "missing": 0,
@@ -7759,7 +7771,7 @@
   "pending": false,
   "photo": "https://cdn2.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__664003427m.jpg",
   "price": 27999,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-21",
@@ -7842,7 +7854,7 @@
  "40666153": {
   "added": "2026-12-09 16:02:17",
   "city": "Київ",
-  "deal_pct": 3.4,
+  "deal_pct": 3.3,
   "dealer": false,
   "drive": "Повний",
   "engine": "3.0",
@@ -7854,7 +7866,7 @@
   "gearbox": "Автомат",
   "id": "40666153",
   "last_checked": "2026-12-12",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 196000,
   "missing": 0,
@@ -7862,7 +7874,7 @@
   "pending": false,
   "photo": "https://cdn2.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__664113652m.jpg",
   "price": 29800,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-21",
@@ -7973,11 +7985,11 @@
   "city": "Чернівці",
   "closed_at": null,
   "days_on_market": 21,
-  "deal_pct": 11.2,
+  "deal_pct": 11.0,
   "dealer": false,
   "drive": "Повний",
   "engine": "3.5",
-  "fair_price": 23800,
+  "fair_price": 23900,
   "first_seen": "2026-11-19",
   "first_time": false,
   "fuel": "Бензин, 3.5 л.",
@@ -7986,7 +7998,7 @@
   "generation_id": 200,
   "id": "40671976",
   "last_checked": "2026-12-11",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 145000,
   "missing": 0,
@@ -7994,7 +8006,7 @@
   "pending": false,
   "photo": "https://cdn1.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__664282366m.jpg",
   "price": 26500,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-21",
@@ -8061,7 +8073,7 @@
   "city": "Львів",
   "closed_at": null,
   "days_on_market": 23,
-  "deal_pct": -11.7,
+  "deal_pct": -11.6,
   "dealer": true,
   "drive": "Повний",
   "engine": "3.0",
@@ -8074,7 +8086,7 @@
   "generation_id": 200,
   "id": "40678192",
   "last_checked": "2026-12-13",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 131000,
   "missing": 0,
@@ -8083,7 +8095,7 @@
   "pending": false,
   "photo": "https://cdn4.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__664441709m.jpg",
   "price": 30980,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-19",
@@ -8166,7 +8178,7 @@
   "city": "Київ",
   "closed_at": null,
   "days_on_market": 26,
-  "deal_pct": 0.9,
+  "deal_pct": 1.0,
   "dealer": true,
   "drive": "Повний",
   "engine": "3.0",
@@ -8178,7 +8190,7 @@
   "gearbox": "Автомат",
   "id": "40690173",
   "last_checked": "2026-12-16",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 109000,
   "missing": 0,
@@ -8186,7 +8198,7 @@
   "pending": false,
   "photo": "https://cdn2.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__664765302m.jpg",
   "price": 37000,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-21",
@@ -8218,7 +8230,7 @@
   "generation_id": 200,
   "id": "40701966",
   "last_checked": "2026-12-08",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 101000,
   "missing": 0,
@@ -8226,7 +8238,7 @@
   "pending": false,
   "photo": "https://cdn3.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__665086153m.jpg",
   "price": 24900,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-19",
@@ -8324,7 +8336,7 @@
  "40705088": {
   "added": "2026-11-19 12:45:46",
   "city": "Дніпро (Дніпропетровськ)",
-  "deal_pct": -19.2,
+  "deal_pct": -19.1,
   "dealer": false,
   "drive": "Повний",
   "engine": "3.0",
@@ -8337,7 +8349,7 @@
   "generation_id": 200,
   "id": "40705088",
   "last_checked": "2026-12-08",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 85000,
   "missing": 0,
@@ -8346,7 +8358,7 @@
   "pending": false,
   "photo": "https://cdn1.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__665270361m.jpg",
   "price": 31000,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-19",
@@ -8376,7 +8388,7 @@
   "dealer": false,
   "drive": "Повний",
   "engine": "3.0",
-  "fair_price": 36500,
+  "fair_price": 36400,
   "first_seen": "2026-11-19",
   "first_time": false,
   "fuel": "Бензин, 3 л.",
@@ -8385,7 +8397,7 @@
   "generation_id": 201,
   "id": "40706707",
   "last_checked": "2026-12-08",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 80000,
   "missing": 0,
@@ -8394,7 +8406,7 @@
   "pending": false,
   "photo": "https://cdn1.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__665212901m.jpg",
   "price": 44000,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-19",
@@ -8507,7 +8519,7 @@
   "city": "Чернівці",
   "closed_at": null,
   "days_on_market": 33,
-  "deal_pct": 39.3,
+  "deal_pct": 39.1,
   "dealer": true,
   "drive": "Повний",
   "engine": "3.5",
@@ -8520,7 +8532,7 @@
   "generation_id": 200,
   "id": "40716087",
   "last_checked": "2026-12-23",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 187000,
   "missing": 0,
@@ -8529,7 +8541,7 @@
   "pending": false,
   "photo": "https://cdn0.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__665473365m.jpg",
   "price": 30500,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-23",
@@ -8562,7 +8574,7 @@
   "generation_id": 19338,
   "id": "40717393",
   "last_checked": "2026-12-12",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-23",
   "mileage": 273000,
   "missing": 0,
@@ -8571,7 +8583,7 @@
   "pending": false,
   "photo": "https://cdn1.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class-coupe__665507741m.jpg",
   "price": 21900,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-23",
@@ -8663,7 +8675,7 @@
   "generation_id": 201,
   "id": "40722015",
   "last_checked": "2026-12-24",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-24",
   "mileage": 124000,
   "missing": 0,
@@ -8672,7 +8684,7 @@
   "pending": false,
   "photo": "https://cdn2.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__665633257m.jpg",
   "price": 38500,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-24",
@@ -8691,7 +8703,7 @@
  "40724387": {
   "added": "2026-11-24 14:11:48",
   "city": "Лебедин",
-  "deal_pct": -0.2,
+  "deal_pct": -0.3,
   "dealer": false,
   "drive": "Повний",
   "engine": "3.5",
@@ -8703,7 +8715,7 @@
   "gearbox": "Автомат",
   "id": "40724387",
   "last_checked": "2026-12-12",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-25",
   "mileage": 131000,
   "missing": 0,
@@ -8711,7 +8723,7 @@
   "pending": false,
   "photo": "https://cdn4.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__665695064m.jpg",
   "price": 26000,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-25",
@@ -8822,11 +8834,11 @@
  "40731203": {
   "added": "2026-12-18 07:34:04",
   "city": "Одеса",
-  "deal_pct": -15.6,
+  "deal_pct": -15.7,
   "dealer": false,
   "drive": "Задній",
   "engine": "3.5",
-  "fair_price": 21300,
+  "fair_price": 21400,
   "first_seen": "2026-12-19",
   "first_time": false,
   "fuel": "Бензин, 3.5 л.",
@@ -8835,7 +8847,7 @@
   "generation_id": 200,
   "id": "40731203",
   "last_checked": "2026-12-19",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 200000,
   "missing": 0,
@@ -8843,7 +8855,7 @@
   "pending": false,
   "photo": "https://cdn0.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__665875655m.jpg",
   "price": 18000,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-12-19",
@@ -8862,7 +8874,7 @@
  "40731995": {
   "added": "2026-11-26 15:05:19",
   "city": "Київ",
-  "deal_pct": 13.8,
+  "deal_pct": 13.9,
   "dealer": false,
   "drive": "Повний",
   "engine": "3.0",
@@ -8874,7 +8886,7 @@
   "gearbox": "Автомат",
   "id": "40731995",
   "last_checked": "2026-12-13",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-27",
   "mileage": 149000,
   "missing": 0,
@@ -8882,7 +8894,7 @@
   "pending": false,
   "photo": "https://cdn2.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__665896357m.jpg",
   "price": 38500,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-27",
@@ -8908,7 +8920,7 @@
  "40733690": {
   "added": "2026-11-26 21:16:04",
   "city": "Фастів",
-  "deal_pct": -9.0,
+  "deal_pct": -9.1,
   "dealer": false,
   "drive": "Повний",
   "engine": "3.5",
@@ -8921,7 +8933,7 @@
   "generation_id": 200,
   "id": "40733690",
   "last_checked": "2026-12-13",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 115000,
   "missing": 0,
@@ -8929,7 +8941,7 @@
   "pending": false,
   "photo": "https://cdn4.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__665944199m.jpg",
   "price": 24500,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-27",
@@ -9012,7 +9024,7 @@
   "generation_id": 19338,
   "id": "40736605",
   "last_checked": "2026-12-13",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 193000,
   "missing": 0,
@@ -9021,7 +9033,7 @@
   "pending": false,
   "photo": "https://cdn0.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class-coupe__666035565m.jpg",
   "price": 30990,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-28",
@@ -9044,7 +9056,7 @@
  "40738690": {
   "added": "2026-11-28 13:27:10",
   "city": "Київ",
-  "deal_pct": -4.9,
+  "deal_pct": -5.1,
   "dealer": false,
   "drive": "Повний",
   "engine": "3.5",
@@ -9057,7 +9069,7 @@
   "generation_id": 200,
   "id": "40738690",
   "last_checked": "2026-12-13",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-29",
   "mileage": 172000,
   "missing": 0,
@@ -9065,7 +9077,7 @@
   "pending": false,
   "photo": "https://cdn2.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__666068697m.jpg",
   "price": 22800,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-29",
@@ -9095,11 +9107,11 @@
  "40739358": {
   "added": "2026-11-28 15:48:03",
   "city": "Велика Олександрівка",
-  "deal_pct": 20.6,
+  "deal_pct": 20.5,
   "dealer": false,
   "drive": "Повний",
   "engine": "3.0",
-  "fair_price": 26900,
+  "fair_price": 27000,
   "first_seen": "2026-11-29",
   "first_time": false,
   "fuel": "Бензин, 3 л.",
@@ -9108,7 +9120,7 @@
   "generation_id": 201,
   "id": "40739358",
   "last_checked": "2026-12-13",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-29",
   "mileage": 229000,
   "missing": 0,
@@ -9117,7 +9129,7 @@
   "pending": false,
   "photo": "https://cdn1.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__666073806m.jpg",
   "price": 32500,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-11-29",
@@ -9135,11 +9147,11 @@
  "40745146": {
   "added": "2026-11-30 10:36:07",
   "city": "Миколаїв",
-  "deal_pct": 27.5,
+  "deal_pct": 27.3,
   "dealer": false,
   "drive": "Повний",
   "engine": "3.0",
-  "fair_price": 23500,
+  "fair_price": 23600,
   "first_seen": "2026-12-01",
   "first_time": false,
   "fuel": "Бензин, 3 л.",
@@ -9148,7 +9160,7 @@
   "generation_id": 201,
   "id": "40745146",
   "last_checked": "2026-12-14",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-12-01",
   "mileage": 296000,
   "missing": 0,
@@ -9156,7 +9168,7 @@
   "pending": false,
   "photo": "https://cdn4.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__666270769m.jpg",
   "price": 30000,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-12-01",
@@ -9231,11 +9243,11 @@
  "40751613": {
   "added": "2026-12-01 22:00:10",
   "city": "Дніпро (Дніпропетровськ)",
-  "deal_pct": -19.7,
+  "deal_pct": -19.6,
   "dealer": false,
   "drive": "Повний",
   "engine": "3.0",
-  "fair_price": 37400,
+  "fair_price": 37300,
   "first_seen": "2026-12-02",
   "first_time": false,
   "fuel": "Бензин, 3 л.",
@@ -9244,7 +9256,7 @@
   "generation_id": 200,
   "id": "40751613",
   "last_checked": "2026-12-14",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-12-02",
   "mileage": 100000,
   "missing": 0,
@@ -9253,7 +9265,7 @@
   "pending": false,
   "photo": "https://cdn1.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__666454371m.jpg",
   "price": 29999,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-12-02",
@@ -9312,7 +9324,7 @@
  "40760069": {
   "added": "2026-12-09 08:36:04",
   "city": "Івано-Франківськ",
-  "deal_pct": -5.7,
+  "deal_pct": -5.6,
   "dealer": false,
   "drive": "Повний",
   "engine": "3.0",
@@ -9325,7 +9337,7 @@
   "generation_id": 19338,
   "id": "40760069",
   "last_checked": "2026-12-10",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 199000,
   "missing": 0,
@@ -9333,7 +9345,7 @@
   "pending": false,
   "photo": "https://cdn4.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class-coupe__666691724m.jpg",
   "price": 29900,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-12-10",
@@ -9367,8 +9379,8 @@
   "gearbox": "Автомат",
   "generation_id": 19338,
   "id": "40765351",
-  "last_checked": "2026-12-25",
-  "last_seen": "2026-12-25",
+  "last_checked": "2026-12-26",
+  "last_seen": "2026-12-26",
   "market_since": "2026-12-06",
   "mileage": 210000,
   "missing": 0,
@@ -9376,7 +9388,7 @@
   "pending": false,
   "photo": "https://cdn4.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class-coupe__666840114m.jpg",
   "price": 21800,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-12-06",
@@ -9430,7 +9442,7 @@
   "gearbox": "Автомат",
   "id": "40770421",
   "last_checked": "2026-12-08",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-12-08",
   "mileage": 134000,
   "missing": 0,
@@ -9438,7 +9450,7 @@
   "pending": false,
   "photo": "https://cdn0.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__666969375m.jpg",
   "price": 30000,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-12-08",
@@ -9456,7 +9468,7 @@
  "40770991": {
   "added": "2026-12-07 17:07:00",
   "city": "Івано-Франківськ",
-  "deal_pct": -22.8,
+  "deal_pct": -22.9,
   "dealer": true,
   "drive": "Задній",
   "engine": "3.5",
@@ -9469,7 +9481,7 @@
   "generation_id": 200,
   "id": "40770991",
   "last_checked": "2026-12-08",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 190000,
   "missing": 0,
@@ -9477,7 +9489,7 @@
   "pending": false,
   "photo": "https://cdn3.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__667001823m.jpg",
   "price": 16800,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-12-08",
@@ -9541,7 +9553,7 @@
  "40775287": {
   "added": "2026-12-08 19:42:03",
   "city": "Івано-Франківськ",
-  "deal_pct": 12.8,
+  "deal_pct": 13.0,
   "dealer": false,
   "drive": "Повний",
   "engine": "3.0",
@@ -9554,7 +9566,7 @@
   "generation_id": 19338,
   "id": "40775287",
   "last_checked": "2026-12-14",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-12-09",
   "mileage": 140000,
   "missing": 0,
@@ -9562,7 +9574,7 @@
   "pending": false,
   "photo": "https://cdn3.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class-coupe__667120258m.jpg",
   "price": 43000,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-12-09",
@@ -9584,7 +9596,7 @@
  "40775860": {
   "added": "2026-12-08 22:42:05",
   "city": "Київ",
-  "deal_pct": -0.5,
+  "deal_pct": -0.6,
   "dealer": false,
   "drive": "Повний",
   "engine": "3.5",
@@ -9597,7 +9609,7 @@
   "generation_id": 200,
   "id": "40775860",
   "last_checked": "2026-12-09",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-12-09",
   "mileage": 171000,
   "missing": 0,
@@ -9605,7 +9617,7 @@
   "pending": false,
   "photo": "https://cdn1.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__667132636m.jpg",
   "price": 22500,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-12-09",
@@ -9656,7 +9668,7 @@
   "generation_id": 200,
   "id": "40780857",
   "last_checked": "2026-12-11",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 139000,
   "missing": 0,
@@ -9665,7 +9677,7 @@
   "pending": false,
   "photo": "https://cdn0.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__667269940m.jpg",
   "price": 25750,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-12-11",
@@ -9684,11 +9696,11 @@
  "40786978": {
   "added": "2026-12-12 09:33:49",
   "city": "Одеса",
-  "deal_pct": -6.0,
+  "deal_pct": -6.1,
   "dealer": false,
   "drive": "Повний",
   "engine": "3.5",
-  "fair_price": 23900,
+  "fair_price": 24000,
   "first_seen": "2026-12-13",
   "first_time": false,
   "fuel": "Бензин, 3.5 л.",
@@ -9697,7 +9709,7 @@
   "generation_id": 200,
   "id": "40786978",
   "last_checked": "2026-12-13",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-12-13",
   "mileage": 143000,
   "missing": 0,
@@ -9705,7 +9717,7 @@
   "pending": false,
   "photo": "https://cdn4.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__667449009m.jpg",
   "price": 22499,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-12-13",
@@ -9736,7 +9748,7 @@
   "generation_id": 201,
   "id": "40788452",
   "last_checked": "2026-12-13",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 97000,
   "missing": 0,
@@ -9745,7 +9757,7 @@
   "pending": false,
   "photo": "https://cdn4.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__667492329m.jpg",
   "price": 43000,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-12-13",
@@ -9806,11 +9818,11 @@
  "40802931": {
   "added": "2026-12-16 16:23:16",
   "city": "Київ",
-  "deal_pct": 27.1,
+  "deal_pct": 26.9,
   "dealer": true,
   "drive": "Повний",
   "engine": "3.5",
-  "fair_price": 22000,
+  "fair_price": 22100,
   "first_seen": "2026-12-17",
   "first_time": false,
   "fuel": "Бензин, 3.5 л.",
@@ -9819,7 +9831,7 @@
   "generation_id": 200,
   "id": "40802931",
   "last_checked": "2026-12-17",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 184000,
   "missing": 0,
@@ -9828,7 +9840,7 @@
   "pending": false,
   "photo": "https://cdn1.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__667901286m.jpg",
   "price": 27990,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-12-17",
@@ -9847,7 +9859,7 @@
  "40814941": {
   "added": "2026-12-20 11:02:17",
   "city": "Київ",
-  "deal_pct": 1.4,
+  "deal_pct": 1.5,
   "dealer": false,
   "drive": "Повний",
   "engine": "3.0",
@@ -9860,7 +9872,7 @@
   "generation_id": 201,
   "id": "40814941",
   "last_checked": "2026-12-21",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-12-21",
   "mileage": 113000,
   "missing": 0,
@@ -9869,7 +9881,7 @@
   "pending": false,
   "photo": "https://cdn0.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__668252530m.jpg",
   "price": 36900,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-12-21",
@@ -9900,7 +9912,7 @@
   "generation_id": 200,
   "id": "40820804",
   "last_checked": "2026-12-22",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 145000,
   "missing": 0,
@@ -9909,7 +9921,7 @@
   "pending": false,
   "photo": "https://cdn0.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__668419400m.jpg",
   "price": 19999,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-12-22",
@@ -9941,7 +9953,7 @@
   "generation_id": 201,
   "id": "40822874",
   "last_checked": "2026-12-23",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "market_since": "2026-11-19",
   "mileage": 145000,
   "missing": 0,
@@ -9950,7 +9962,7 @@
   "pending": false,
   "photo": "https://cdn1.riastatic.com/photosnew/auto/photo/mercedes-benz_gle-class__668473081m.jpg",
   "price": 29990,
-  "price_checked": "2026-12-25",
+  "price_checked": "2026-12-26",
   "price_history": [
    [
     "2026-12-23",
