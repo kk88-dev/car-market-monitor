@@ -5567,5 +5567,16 @@
   "title": "Mercedes-Benz GLE-Class",
   "type": "removed",
   "year": 2017
+ },
+ {
+  "date": "2026-12-28",
+  "diff": -500,
+  "id": "40765351",
+  "new": 20800,
+  "old": 21300,
+  "price": 21300,
+  "title": "Mercedes-Benz GLE-Class Coupe",
+  "type": "price",
+  "year": 2016
  }
 ]
